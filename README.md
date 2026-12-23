@@ -8,13 +8,17 @@ Portofolio pribadi **Farid Rahmatillah**, mahasiswa Ilmu Komputer dan web develo
 
 ## Fitur
 
-- **Satu halaman** — hero, about (`profile.json`), skills, projects, journey, dan kontak.
-- **Dua project unggulan** (InventaHub, Smart-Chef-AI) plus grid 6 project lain dengan filter kategori: Semua, Web App, Data & API, Tools.
-- **Konten terminal** — prompt `$ ./perkenalan`, kartu `profile.json`, daftar skill berlabel folder, dan timeline perjalanan belajar.
-- **Interaksi ringan** — salin email ke clipboard, menu mobile, tombol kembali ke atas, highlight navigasi aktif, dan animasi reveal saat scroll.
-- **Responsif** — diuji di desktop 1440px dan mobile 390px tanpa overflow horizontal.
-- **Aksesibel & hemat gerak** — atribut ARIA, fokus keyboard, dan animasi yang berhenti kalau `prefers-reduced-motion` aktif.
-- **Siap dibagikan** — metadata Open Graph dengan gambar PNG 1200×630 (`assets/og-image.png`).
+- **Satu halaman** — hero, about, skills, projects, journey, dan kontak dengan navigasi aktif mengikuti posisi scroll.
+- **Hero dengan terminal hidup** — foto profil, status "Terbuka untuk magang & kolaborasi", strip statistik (`8 project`, `6+ teknologi`, `3 project baru 2026`), dan terminal `neofetch` yang mengetik command `whoami`, `stack`, `projects`, `contact` secara bergantian. Command juga bisa diklik untuk mengganti output langsung.
+- **About** — kartu `farid@porto — profile` berisi foto dan panel **Sekarang** (lagi dibangun, lagi dipelajari, terbuka untuk).
+- **Skills bento** — tiga kartu kategori (Frontend, Backend, Tools) dengan ikon dan chip ber-label, plus baris eksplorasi `data visualization`, `API publik`, `CLI tools`, `integrasi AI`.
+- **Projects** — dua project unggulan bernomor (`01` InventaHub, `02` Smart-Chef-AI) dengan layout zig-zag, lalu grid 6 project lain dengan filter kategori: Semua, Web App, Data & API, Tools. Kartu menampilkan tombol `demo ↗` / `kode` saat hover atau fokus.
+- **Journey** — timeline bergradien dengan tag teknologi di tiap tahap, dari fondasi HTML/CSS/JS sampai eksplorasi sekarang.
+- **Kontak** — CTA besar `Punya ide atau peluang? Ajak aku ngobrol.`, tombol Email dan GitHub, plus tombol salin email ke clipboard dengan umpan balik status.
+- **Detail interaktif** — scroll progress bar di bawah header, spotlight kursor pada kartu, tombol kembali ke atas, dan animasi reveal saat scroll.
+- **Responsif** — diuji dari 360px sampai 1440px tanpa overflow horizontal.
+- **Aksesibel & hemat gerak** — atribut ARIA, fokus keyboard, dan animasi/autoplay terminal yang berhenti kalau `prefers-reduced-motion` aktif.
+- **Siap dibagikan** — metadata Open Graph dengan gambar PNG 1200×630 (`assets/og-image.png`) yang memuat foto profil.
 
 ## Stack
 
@@ -23,7 +27,7 @@ Portofolio pribadi **Farid Rahmatillah**, mahasiswa Ilmu Komputer dan web develo
 | Markup | HTML5 semantik |
 | Styling | Tailwind CSS v4 via `@tailwindcss/cli` (token tema di `src/input.css`) |
 | Interaksi | JavaScript murni (ES2020+, tanpa library) |
-| Aset | Cover project & favicon berupa SVG buatan sendiri, OG image PNG |
+| Aset | Cover project & favicon berupa SVG buatan sendiri, foto profil JPEG, OG image PNG |
 | Deploy | GitHub Pages (statis, tanpa server) |
 
 ## Menjalankan lokal
@@ -55,12 +59,13 @@ porto/
 │   └── input.css           # import Tailwind + token tema + komponen kustom
 ├── assets/
 │   ├── style.css           # hasil build Tailwind (jangan diedit manual)
+│   ├── profile.jpg         # foto profil (dipakai di hero, about, dan OG image)
 │   ├── favicon.svg
-│   ├── og-image.svg        # sumber OG image
+│   ├── og-image.svg        # sumber OG image (foto di-embed sebagai base64)
 │   ├── og-image.png        # OG image 1200×630 untuk media sosial
 │   └── projects/           # 8 cover SVG project (1200×750)
 ├── js/
-│   └── main.js             # menu mobile, filter project, copy email, reveal, dsb.
+│   └── main.js             # menu mobile, terminal, filter project, copy email, reveal, spotlight, dsb.
 ├── .nojekyll               # lewati pemrosesan Jekyll di GitHub Pages
 ├── package.json
 └── README.md
@@ -69,10 +74,11 @@ porto/
 ## Kustomisasi
 
 - **Email / kontak** — cari `faridrahmatillah972@gmail.com` di `index.html` (ada di link `mailto:`, tombol salin, dan teks kontak) lalu ganti.
-- **Teks & data diri** — semua konten ada di `index.html`; data `profile.json` ada di bagian About.
+- **Teks & data diri** — semua konten ada di `index.html`; panel "Sekarang" ada di bagian About dan output command terminal ada di `js/main.js` (`TERMINAL_OUTPUT`).
+- **Foto profil** — ganti `assets/profile.jpg` (disarankan potret vertikal); crop wajah diatur lewat class `object-position`/transform di `index.html`. Fallback monogram `FR` tampil otomatis kalau foto gagal dimuat.
 - **Skills & project** — daftar chip skill, kartu project (termasuk `data-categories="web|data|tools"` untuk filter), dan timeline ada di `index.html`.
 - **Warna & font** — ubah token di `@theme` pada `src/input.css`, lalu `npm run build`.
-- **OG image** — edit `assets/og-image.svg`, render ulang ke PNG 1200×630, simpan sebagai `assets/og-image.png`. Path `og:image` di `index.html` sudah memakai URL absolut `https://faridrahmatillah.github.io/assets/og-image.png`.
+- **OG image** — `assets/og-image.svg` memuat foto sebagai data URI base64. Setelah mengganti foto, perbarui data URI di `og-image.svg` lalu render ulang ke PNG 1200×630 dan simpan sebagai `assets/og-image.png`. Path `og:image` di `index.html` sudah memakai URL absolut `https://faridrahmatillah.github.io/assets/og-image.png`.
 - **Cover project** — file SVG di `assets/projects/` adalah mockup ilustratif (bukan screenshot mentah). Setiap repo project menyimpan salinan cover-nya di `assets/preview.svg` untuk ditampilkan di README.
 
 ## Deploy ke GitHub Pages

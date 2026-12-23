@@ -11,18 +11,33 @@
     <meta name="author" content="Farid Rahmatillah" />
     <meta name="theme-color" content="#050908" />
     <meta name="color-scheme" content="dark" />
+    <link rel="canonical" href="https://faridrahmatillah.github.io/" />
 
-    <!-- Open Graph / social share. Ganti URL gambar jadi absolut setelah deploy. -->
+    <!-- Open Graph / social share -->
     <meta property="og:type" content="website" />
+    <meta property="og:locale" content="id_ID" />
+    <meta property="og:site_name" content="Farid Rahmatillah" />
+    <meta property="og:url" content="https://faridrahmatillah.github.io/" />
     <meta property="og:title" content="Farid Rahmatillah — Web Developer" />
     <meta
       property="og:description"
       content="Mahasiswa Ilmu Komputer yang membangun aplikasi web dari tampilan sampai database — dan sesekali bereksperimen dengan AI, data, dan tools."
     />
     <meta property="og:image" content="https://faridrahmatillah.github.io/assets/og-image.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Kartu pratinjau portofolio Farid Rahmatillah dengan foto profil dan terminal" />
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Farid Rahmatillah — Web Developer" />
+    <meta
+      name="twitter:description"
+      content="Mahasiswa Ilmu Komputer yang membangun aplikasi web dari tampilan sampai database — dan sesekali bereksperimen dengan AI, data, dan tools."
+    />
+    <meta name="twitter:image" content="https://faridrahmatillah.github.io/assets/og-image.png" />
 
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" as="image" href="assets/profile.jpg" type="image/jpeg" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -44,7 +59,10 @@
         "name": "Farid Rahmatillah",
         "jobTitle": "Web Developer",
         "description": "Mahasiswa Ilmu Komputer dan web developer yang fokus pada pengembangan web fullstack.",
-        "sameAs": ["https://github.com/faridrahmatillah"]
+        "url": "https://faridrahmatillah.github.io/",
+        "image": "https://faridrahmatillah.github.io/assets/profile.jpg",
+        "sameAs": ["https://github.com/faridrahmatillah"],
+        "knowsAbout": ["Web Development", "Laravel", "Node.js", "React", "Tailwind CSS", "MySQL", "Gemini API"]
       }
     </script>
   </head>
@@ -59,12 +77,12 @@
     <!-- ============ HEADER ============ -->
     <header
       id="site-header"
-      class="fixed inset-x-0 top-0 z-50 border-b border-ink-700/70 bg-ink-950/80 backdrop-blur-xl transition-colors duration-300"
+      class="fixed inset-x-0 top-0 z-50 border-b border-ink-800/80 bg-ink-950/75 backdrop-blur-xl transition-colors duration-300"
     >
-      <div class="mx-auto flex h-16 w-full max-w-6xl items-center justify-between px-6">
+      <div class="mx-auto flex h-16 w-full max-w-6xl items-center justify-between gap-4 px-6">
         <a
           href="#home"
-          class="group inline-flex items-center gap-2.5 font-mono text-sm font-semibold text-mist-100"
+          class="group inline-flex shrink-0 items-center gap-2.5 font-mono text-sm font-semibold text-mist-100"
           aria-label="Farid Rahmatillah — kembali ke atas"
         >
           <span
@@ -75,7 +93,7 @@
           <span>~/<span class="text-mint-400">farid</span></span>
         </a>
 
-        <nav class="hidden items-center gap-7 md:flex" aria-label="Navigasi utama">
+        <nav class="hidden items-center gap-7 lg:flex" aria-label="Navigasi utama">
           <a class="nav-link font-mono text-[13px] text-mist-400 transition-colors hover:text-mist-100" href="#about">~/about</a>
           <a class="nav-link font-mono text-[13px] text-mist-400 transition-colors hover:text-mist-100" href="#skills">~/skills</a>
           <a class="nav-link font-mono text-[13px] text-mist-400 transition-colors hover:text-mist-100" href="#projects">~/projects</a>
@@ -83,12 +101,13 @@
           <a class="nav-link font-mono text-[13px] text-mist-400 transition-colors hover:text-mist-100" href="#contact">~/contact</a>
         </nav>
 
-        <div class="hidden items-center gap-3 md:flex">
+        <div class="hidden items-center gap-2.5 lg:flex">
           <a
             href="https://github.com/faridrahmatillah"
             target="_blank"
             rel="noopener noreferrer"
-            class="inline-flex h-9 items-center gap-2 rounded-lg border border-ink-600 bg-ink-850/70 px-3.5 font-mono text-xs text-mist-200 transition-colors hover:border-mint-400/50 hover:text-mint-200"
+            class="icon-btn"
+            aria-label="GitHub Farid Rahmatillah"
           >
             <svg viewBox="0 0 24 24" class="h-4 w-4" aria-hidden="true">
               <path
@@ -96,14 +115,19 @@
                 d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2.16c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"
               />
             </svg>
-            GitHub
+          </a>
+          <a href="#contact" class="btn btn-primary btn-sm">
+            Hubungi Aku
+            <svg viewBox="0 0 24 24" class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 17 17 7m0 0H8m9 0v9" />
+            </svg>
           </a>
         </div>
 
         <button
           id="menu-toggle"
           type="button"
-          class="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-ink-600 bg-ink-850/70 text-mist-200 transition-colors hover:border-mint-400/40 md:hidden"
+          class="icon-btn h-10 w-10 lg:hidden"
           aria-expanded="false"
           aria-controls="mobile-menu"
           aria-label="Buka menu navigasi"
@@ -117,146 +141,189 @@
         </button>
       </div>
 
-      <div id="mobile-menu" class="hidden border-t border-ink-700/70 bg-ink-950/95 backdrop-blur-xl md:hidden">
+      <div id="mobile-menu" class="hidden border-t border-ink-800/90 bg-ink-950/95 backdrop-blur-xl lg:hidden">
         <nav class="mx-auto flex w-full max-w-6xl flex-col px-4 py-4 font-mono text-sm" aria-label="Navigasi mobile">
-          <a class="rounded-lg px-3 py-3 text-mist-200 transition-colors hover:bg-ink-850 hover:text-mint-300" href="#about"><span class="mr-2 text-mint-400">$</span>~/about</a>
-          <a class="rounded-lg px-3 py-3 text-mist-200 transition-colors hover:bg-ink-850 hover:text-mint-300" href="#skills"><span class="mr-2 text-mint-400">$</span>~/skills</a>
-          <a class="rounded-lg px-3 py-3 text-mist-200 transition-colors hover:bg-ink-850 hover:text-mint-300" href="#projects"><span class="mr-2 text-mint-400">$</span>~/projects</a>
-          <a class="rounded-lg px-3 py-3 text-mist-200 transition-colors hover:bg-ink-850 hover:text-mint-300" href="#journey"><span class="mr-2 text-mint-400">$</span>~/journey</a>
-          <a class="rounded-lg px-3 py-3 text-mist-200 transition-colors hover:bg-ink-850 hover:text-mint-300" href="#contact"><span class="mr-2 text-mint-400">$</span>~/contact</a>
-          <a
-            class="mt-3 inline-flex items-center justify-center gap-2 rounded-lg border border-ink-600 bg-ink-850 px-3 py-3 text-mist-100 transition-colors hover:border-mint-400/50 hover:text-mint-200"
-            href="https://github.com/faridrahmatillah"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <svg viewBox="0 0 24 24" class="h-4 w-4" aria-hidden="true">
-              <path
-                fill="currentColor"
-                d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2.16c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"
-              />
-            </svg>
-            GitHub — faridrahmatillah
-          </a>
+          <a class="mobile-link" href="#about"><span><span class="mr-2.5 text-[11px] text-mint-400">01</span>~/about</span><span class="text-mist-500" aria-hidden="true">→</span></a>
+          <a class="mobile-link" href="#skills"><span><span class="mr-2.5 text-[11px] text-mint-400">02</span>~/skills</span><span class="text-mist-500" aria-hidden="true">→</span></a>
+          <a class="mobile-link" href="#projects"><span><span class="mr-2.5 text-[11px] text-mint-400">03</span>~/projects</span><span class="text-mist-500" aria-hidden="true">→</span></a>
+          <a class="mobile-link" href="#journey"><span><span class="mr-2.5 text-[11px] text-mint-400">04</span>~/journey</span><span class="text-mist-500" aria-hidden="true">→</span></a>
+          <a class="mobile-link" href="#contact"><span><span class="mr-2.5 text-[11px] text-mint-400">05</span>~/contact</span><span class="text-mist-500" aria-hidden="true">→</span></a>
+          <div class="mt-3 grid grid-cols-[auto_1fr] gap-2 border-t border-ink-800 px-1 pt-4">
+            <a
+              href="https://github.com/faridrahmatillah"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-ghost btn-sm"
+            >
+              <svg viewBox="0 0 24 24" class="h-4 w-4" aria-hidden="true">
+                <path
+                  fill="currentColor"
+                  d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2.16c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"
+                />
+              </svg>
+              GitHub
+            </a>
+            <a href="#contact" class="btn btn-primary btn-sm">Hubungi Aku</a>
+          </div>
         </nav>
       </div>
+
+      <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress"></span></div>
     </header>
 
     <main id="main">
       <!-- ============ HERO ============ -->
-      <section id="home" class="relative overflow-hidden pb-20 pt-32 md:pb-28 md:pt-40">
+      <section id="home" class="relative overflow-hidden pb-20 pt-28 md:pb-28 md:pt-36 lg:pb-32 lg:pt-40">
         <div class="bg-grid pointer-events-none absolute inset-0" aria-hidden="true"></div>
-        <div class="pointer-events-none absolute -right-32 -top-40 h-[34rem] w-[34rem] rounded-full bg-mint-500/10 blur-[120px]" aria-hidden="true"></div>
-        <div class="pointer-events-none absolute -left-40 top-1/2 h-80 w-80 rounded-full bg-sky-glow/5 blur-[110px]" aria-hidden="true"></div>
+        <div class="pointer-events-none absolute -right-24 -top-28 h-[34rem] w-[34rem] rounded-full bg-mint-500/10 blur-[120px]" aria-hidden="true"></div>
+        <div class="pointer-events-none absolute -left-32 top-1/3 h-96 w-96 rounded-full bg-sky-glow/[0.06] blur-[110px]" aria-hidden="true"></div>
+        <div class="pointer-events-none absolute bottom-0 left-1/2 h-64 w-[42rem] -translate-x-1/2 rounded-full bg-mint-500/[0.05] blur-[100px]" aria-hidden="true"></div>
 
-        <div class="relative mx-auto grid w-full max-w-6xl items-center gap-14 px-6 lg:grid-cols-[1.05fr_0.95fr] lg:gap-12">
+        <div class="relative mx-auto grid w-full max-w-6xl items-center gap-12 px-6 lg:grid-cols-[1.04fr_0.96fr] lg:gap-10 xl:gap-14">
           <!-- intro -->
           <div>
             <p class="term-line font-mono text-sm text-mist-400" style="--d: 60ms">
               <span class="text-mint-400">$</span> ./perkenalan
             </p>
 
-            <div class="term-line mt-6" style="--d: 140ms">
-              <span class="inline-flex items-center gap-2.5 rounded-full border border-ink-600 bg-ink-850/80 py-1.5 pl-3 pr-4 font-mono text-[11px] text-mist-300 sm:text-xs">
-                <span class="relative flex h-2 w-2" aria-hidden="true">
-                  <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-mint-400 opacity-60"></span>
-                  <span class="relative inline-flex h-2 w-2 rounded-full bg-mint-400"></span>
-                </span>
+            <div class="term-line mt-6 flex flex-wrap items-center gap-2.5" style="--d: 120ms">
+              <span class="badge">
+                <span class="h-1.5 w-1.5 rounded-full bg-mist-400" aria-hidden="true"></span>
                 Mahasiswa Ilmu Komputer
+              </span>
+              <span class="badge badge-mint">
+                <span class="pulse-dot" aria-hidden="true"></span>
+                Terbuka untuk magang &amp; kolaborasi
               </span>
             </div>
 
-            <h1 class="term-line mt-6 text-[2.6rem] font-bold leading-[1.06] tracking-tight text-mist-50 sm:text-6xl lg:text-[4.25rem]" style="--d: 220ms">
-              Farid<br />
-              <span class="bg-gradient-to-r from-mint-300 via-mint-400 to-emerald-500 bg-clip-text text-transparent">Rahmatillah</span>
+            <h1
+              class="term-line mt-6 text-[2.95rem] font-extrabold leading-[0.93] tracking-[-0.045em] text-mist-50 sm:text-6xl lg:text-[4.05rem] xl:text-[4.75rem]"
+              style="--d: 200ms"
+            >
+              Farid
+              <span class="mt-1 block text-gradient-mint">Rahmatillah</span>
             </h1>
 
-            <p class="term-line mt-5 font-mono text-sm text-mist-300 sm:text-base" style="--d: 300ms">
-              Web Developer <span class="text-mint-400">/</span> Fullstack Learner
+            <p class="term-line mt-6 font-mono text-sm text-mist-300 sm:text-base" style="--d: 280ms">
+              Web Developer <span class="mx-1 text-mint-400">/</span> Fullstack Learner
             </p>
 
-            <p class="term-line mt-5 max-w-xl text-base leading-relaxed text-mist-400 sm:text-lg" style="--d: 360ms">
+            <p class="term-line mt-4 max-w-xl text-base leading-relaxed text-mist-400 sm:text-[17px]" style="--d: 340ms">
               Aku membangun aplikasi web dari tampilan sampai database — dan sesekali bereksperimen dengan AI, data, dan
               tools kecil yang bikin kerjaan lebih cepat.
             </p>
 
-            <div class="term-line mt-8 flex flex-wrap items-center gap-3" style="--d: 440ms">
-              <a
-                href="#projects"
-                class="inline-flex items-center justify-center gap-2 rounded-xl bg-mint-400 px-5 py-3 font-mono text-sm font-semibold text-ink-950 transition-all duration-300 hover:bg-mint-300 hover:shadow-[0_0_34px_-8px_rgba(52,211,153,0.75)]"
-              >
+            <div class="term-line mt-8 flex flex-wrap items-center gap-3" style="--d: 420ms">
+              <a href="#projects" class="btn btn-primary">
                 Lihat Projects
                 <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M12 5v14m0 0-6-6m6 6 6-6" />
                 </svg>
               </a>
-              <a
-                href="#contact"
-                class="inline-flex items-center justify-center gap-2 rounded-xl border border-ink-600 bg-ink-850/70 px-5 py-3 font-mono text-sm font-medium text-mist-100 transition-colors hover:border-mint-400/50 hover:text-mint-200"
-              >
+              <a href="#contact" class="btn btn-ghost">
                 Hubungi Aku
+                <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14m0 0-5-5m5 5-5 5" />
+                </svg>
               </a>
             </div>
 
-            <p class="term-line mt-8 font-mono text-xs text-mist-500" style="--d: 520ms">
-              <span class="text-mint-400">//</span> 8 project · Laravel · Node.js · React · Tailwind
-            </p>
+            <dl class="term-line mt-10 grid max-w-lg grid-cols-3 gap-3 border-t border-ink-800/80 pt-6" style="--d: 520ms">
+              <div class="flex flex-col-reverse">
+                <dt class="mt-1.5 font-mono text-[10px] uppercase tracking-[0.12em] text-mist-500 sm:text-[11px]">project</dt>
+                <dd class="text-2xl font-bold tracking-tight text-mist-50 sm:text-3xl">8</dd>
+              </div>
+              <div class="flex flex-col-reverse border-l border-ink-800/80 pl-5">
+                <dt class="mt-1.5 font-mono text-[10px] uppercase tracking-[0.12em] text-mist-500 sm:text-[11px]">teknologi</dt>
+                <dd class="text-2xl font-bold tracking-tight text-mist-50 sm:text-3xl">6<span class="text-mint-400">+</span></dd>
+              </div>
+              <div class="flex flex-col-reverse border-l border-ink-800/80 pl-5">
+                <dt class="mt-1.5 font-mono text-[10px] uppercase tracking-[0.12em] text-mist-500 sm:text-[11px]">project baru 2026</dt>
+                <dd class="text-2xl font-bold tracking-tight text-mist-50 sm:text-3xl">3</dd>
+              </div>
+            </dl>
           </div>
 
           <!-- terminal -->
-          <div class="relative">
-            <div class="pointer-events-none absolute -inset-6 rounded-[2rem] bg-mint-400/10 blur-3xl" aria-hidden="true"></div>
-            <div class="relative overflow-hidden rounded-2xl border border-ink-600 bg-ink-900 shadow-2xl shadow-black/50">
-              <div class="flex items-center gap-2 border-b border-ink-700 bg-ink-850 px-4 py-3">
+          <div class="term-line relative" style="--d: 320ms">
+            <div class="pointer-events-none absolute -inset-5 rounded-[2.5rem] bg-mint-400/10 blur-3xl" aria-hidden="true"></div>
+            <div class="terminal-frame relative">
+              <div class="terminal-head">
                 <span class="h-2.5 w-2.5 rounded-full bg-[#ff5f57]" aria-hidden="true"></span>
                 <span class="h-2.5 w-2.5 rounded-full bg-[#febc2e]" aria-hidden="true"></span>
                 <span class="h-2.5 w-2.5 rounded-full bg-[#28c840]" aria-hidden="true"></span>
                 <p class="flex-1 truncate text-center font-mono text-[11px] text-mist-500">farid@porto — zsh</p>
-                <span class="font-mono text-[10px] text-mist-500" aria-hidden="true">⌘</span>
+                <span class="hidden items-center gap-1.5 font-mono text-[10px] text-mint-400/90 sm:inline-flex">
+                  <span class="h-1.5 w-1.5 rounded-full bg-mint-400" aria-hidden="true"></span>live
+                </span>
               </div>
 
-              <div class="overflow-x-auto p-5 font-mono text-[12px] leading-relaxed sm:p-6 sm:text-[13px]">
-                <div class="min-w-[19rem] space-y-1">
-                  <p class="term-line" style="--d: 420ms">
-                    <span class="text-mint-400">farid@porto</span><span class="text-mist-500">:</span><span class="text-sky-glow">~</span><span class="text-mist-500">$</span>
-                    <span class="text-mist-100">whoami</span>
-                  </p>
-                  <p class="term-line pb-2 text-mist-300" style="--d: 520ms">Farid Rahmatillah</p>
+              <div class="p-5 sm:p-6">
+                <p class="font-mono text-[11px] text-mist-500"><span class="text-mint-400">$</span> neofetch</p>
 
-                  <p class="term-line" style="--d: 620ms">
-                    <span class="text-mint-400">farid@porto</span><span class="text-mist-500">:</span><span class="text-sky-glow">~</span><span class="text-mist-500">$</span>
-                    <span class="text-mist-100">cat role.txt</span>
-                  </p>
-                  <p class="term-line pb-2 text-amber-glow" style="--d: 720ms">Mahasiswa Ilmu Komputer · Web Developer</p>
-
-                  <p class="term-line" style="--d: 820ms">
-                    <span class="text-mint-400">farid@porto</span><span class="text-mist-500">:</span><span class="text-sky-glow">~</span><span class="text-mist-500">$</span>
-                    <span class="text-mist-100">ls stack/</span>
-                  </p>
-                  <p class="term-line flex flex-wrap gap-x-3 gap-y-1 pb-2 text-sky-glow" style="--d: 920ms">
-                    <span>laravel/</span><span>nodejs/</span><span>react/</span><span>tailwind/</span><span>mysql/</span><span>gemini-api/</span>
-                  </p>
-
-                  <p class="term-line" style="--d: 1020ms">
-                    <span class="text-mint-400">farid@porto</span><span class="text-mist-500">:</span><span class="text-sky-glow">~</span><span class="text-mist-500">$</span>
-                    <span class="text-mist-100">git log --oneline -3</span>
-                  </p>
-                  <div class="term-line space-y-1 pb-2" style="--d: 1120ms">
-                    <p><span class="text-amber-glow">a1f9c2d</span> <span class="text-mist-300">porto: personal website</span></p>
-                    <p><span class="text-amber-glow">7c3e8b1</span> <span class="text-mist-300">smart-chef-ai: AI recipe generator</span></p>
-                    <p><span class="text-amber-glow">d92a4f0</span> <span class="text-mist-300">inventahub: inventory app</span></p>
+                <div class="mt-4 flex items-start gap-4 sm:gap-5">
+                  <div class="avatar-frame relative aspect-[4/5] w-[5.5rem] shrink-0 rounded-xl sm:w-[6.5rem]">
+                    <span class="avatar-fallback text-xl sm:text-2xl" aria-hidden="true">FR</span>
+                    <img
+                      src="assets/profile.jpg"
+                      alt="Foto Farid Rahmatillah"
+                      width="720"
+                      height="1280"
+                      class="relative h-full w-full scale-[1.5] object-cover object-[50%_38%]"
+                      onerror="this.remove()"
+                    />
                   </div>
 
-                  <p class="term-line" style="--d: 1240ms">
-                    <span class="text-mint-400">farid@porto</span><span class="text-mist-500">:</span><span class="text-sky-glow">~</span><span class="text-mist-500">$</span>
+                  <dl class="min-w-0 flex-1 space-y-1 font-mono text-[11px] leading-relaxed sm:text-xs">
+                    <div class="flex gap-1.5">
+                      <dt class="w-[3.2rem] shrink-0 text-mint-300">role</dt>
+                      <dd class="min-w-0 text-mist-300"><span class="mr-1 text-mist-500">:</span>Web Developer</dd>
+                    </div>
+                    <div class="flex gap-1.5">
+                      <dt class="w-[3.2rem] shrink-0 text-mint-300">status</dt>
+                      <dd class="min-w-0 text-mist-300"><span class="mr-1 text-mist-500">:</span>Mahasiswa Ilmu Komputer</dd>
+                    </div>
+                    <div class="flex gap-1.5">
+                      <dt class="w-[3.2rem] shrink-0 text-mint-300">stack</dt>
+                      <dd class="min-w-0 text-sky-glow"><span class="mr-1 text-mist-500">:</span>Laravel · Node · React</dd>
+                    </div>
+                    <div class="flex gap-1.5">
+                      <dt class="w-[3.2rem] shrink-0 text-mint-300">lokasi</dt>
+                      <dd class="min-w-0 text-mist-300"><span class="mr-1 text-mist-500">:</span>Indonesia · UTC+7</dd>
+                    </div>
+                    <div class="flex gap-1.5">
+                      <dt class="w-[3.2rem] shrink-0 text-mint-300">fokus</dt>
+                      <dd class="min-w-0 text-mist-300"><span class="mr-1 text-mist-500">:</span>Web Development</dd>
+                    </div>
+                  </dl>
+                </div>
+
+                <div class="mt-5 border-t border-ink-800/90 pt-4">
+                  <p class="flex flex-wrap items-center gap-x-1.5 font-mono text-xs text-mist-500 sm:text-[13px]">
+                    <span class="text-mint-400">farid@porto</span><span>:</span><span class="text-sky-glow">~</span><span>$</span>
+                    <span id="terminal-cmd" class="text-mist-50">whoami</span>
                     <span class="caret" aria-hidden="true"></span>
                   </p>
+                  <div
+                    id="terminal-output"
+                    class="mt-2.5 min-h-[4rem] space-y-1 font-mono text-[11.5px] leading-relaxed text-mist-300 sm:min-h-[3.25rem] sm:text-xs"
+                    aria-live="polite"
+                  >
+                    <p><span class="text-mist-50">Farid Rahmatillah</span> <span class="text-mist-500">//</span> mahasiswa Ilmu Komputer &amp; web developer.</p>
+                  </div>
                 </div>
               </div>
 
-              <div class="flex items-center justify-between border-t border-ink-700 bg-ink-850/70 px-4 py-2 font-mono text-[10.5px] text-mist-500">
-                <span>main</span>
-                <span>UTF-8 · LF</span>
+              <div class="flex flex-wrap items-center gap-1.5 border-t border-ink-800/90 bg-ink-950/50 px-4 py-3 sm:px-5">
+                <span class="mr-1 font-mono text-[10px] uppercase tracking-[0.16em] text-mist-500">coba</span>
+                <button type="button" class="terminal-cmd-btn is-active" data-terminal-cmd="whoami">whoami</button>
+                <button type="button" class="terminal-cmd-btn" data-terminal-cmd="stack">stack</button>
+                <button type="button" class="terminal-cmd-btn" data-terminal-cmd="projects">projects</button>
+                <button type="button" class="terminal-cmd-btn" data-terminal-cmd="contact">contact</button>
+                <span class="ml-auto hidden items-center gap-1.5 font-mono text-[10px] text-mist-500 sm:inline-flex">
+                  <span class="h-1.5 w-1.5 rounded-full bg-mint-400" aria-hidden="true"></span>interaktif
+                </span>
               </div>
             </div>
           </div>
@@ -266,166 +333,406 @@
       <!-- ============ ABOUT ============ -->
       <section id="about" class="relative scroll-mt-24 py-20 md:py-28">
         <div class="mx-auto w-full max-w-6xl px-6">
-          <div class="reveal">
-            <p class="font-mono text-sm text-mint-400"><span class="text-mist-500">~/</span>about</p>
-            <h2 class="mt-3 text-3xl font-bold tracking-tight text-mist-50 md:text-4xl">Kenalan dulu, yuk.</h2>
+          <div class="reveal flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+            <div>
+              <p class="section-tag">
+                <span class="text-mint-400">~/</span>about
+                <span class="section-rule" aria-hidden="true"></span>
+                01
+              </p>
+              <h2 class="mt-3 text-3xl font-bold tracking-tight text-mist-50 sm:text-4xl">Kenalan dulu, yuk.</h2>
+            </div>
+            <p class="hidden font-mono text-[11px] text-mist-500 sm:block">// singkat, padat, apa adanya</p>
           </div>
 
-          <div class="mt-10 grid gap-10 lg:grid-cols-[1.08fr_0.92fr] lg:items-start lg:gap-14">
-            <div class="reveal space-y-5 text-base leading-relaxed text-mist-300 md:text-[1.05rem]">
-              <p>
-                Aku <strong class="font-semibold text-mist-100">Farid Rahmatillah</strong>, mahasiswa Ilmu Komputer yang paling suka
-                saat sebuah ide berhasil jadi aplikasi yang beneran jalan. Dari halaman statis, React, API Node.js, sampai
-                aplikasi Laravel dengan database dan Docker — semuanya aku coba biar paham alurnya dari ujung ke ujung.
-              </p>
-              <p>
-                Selain bikin fitur, aku peduli sama hal-hal kecil yang bikin project terasa matang: struktur kode yang rapi,
-                keamanan API key, dokumentasi yang jelas, dan pengalaman pengguna. Aku juga nyaman kerja tim — beberapa
-                project kuliah dikerjakan bareng teman dengan pembagian tugas yang jelas.
-              </p>
-              <p>
-                Buatku, <em class="not-italic text-mist-100">“masih eksplorasi”</em> bukan berarti belum punya arah. Aku sedang
-                melebarkan fokus dari web development ke data, AI, dan tools — dan portofolio ini jadi catatan perjalanannya.
-              </p>
-            </div>
-
-            <div class="reveal overflow-hidden rounded-2xl border border-ink-700 bg-ink-900 shadow-xl shadow-black/30" style="--reveal-delay: 120ms">
-              <div class="flex items-center gap-2 border-b border-ink-700 bg-ink-850 px-4 py-3">
+          <div class="mt-10 grid gap-8 lg:grid-cols-12 lg:gap-10">
+            <!-- profile card -->
+            <article class="reveal spotlight lift group flex h-full flex-col overflow-hidden rounded-[1.6rem] border border-ink-700 bg-ink-900/70 shadow-2xl shadow-black/30 lg:col-span-5">
+              <div class="flex items-center gap-2 border-b border-ink-800 bg-ink-900/90 px-4 py-3">
                 <span class="h-2.5 w-2.5 rounded-full bg-[#ff5f57]" aria-hidden="true"></span>
                 <span class="h-2.5 w-2.5 rounded-full bg-[#febc2e]" aria-hidden="true"></span>
                 <span class="h-2.5 w-2.5 rounded-full bg-[#28c840]" aria-hidden="true"></span>
-                <span class="ml-3 font-mono text-[11px] text-mist-500">profile.json</span>
+                <span class="ml-2 flex-1 truncate text-center font-mono text-[11px] text-mist-500">farid@porto — profile</span>
+                <span class="font-mono text-[10px] font-semibold tracking-[0.18em] text-mint-400/80" aria-hidden="true">FR</span>
               </div>
-              <pre class="overflow-x-auto p-5 font-mono text-[12.5px] leading-[1.8] text-mist-200 sm:p-6 sm:text-[13px]"><code><span class="text-mist-500">{</span>
-  <span class="text-mint-300">"nama"</span><span class="text-mist-500">:</span> <span class="text-amber-glow">"Farid Rahmatillah"</span><span class="text-mist-500">,</span>
-  <span class="text-mint-300">"status"</span><span class="text-mist-500">:</span> <span class="text-amber-glow">"Mahasiswa Ilmu Komputer"</span><span class="text-mist-500">,</span>
-  <span class="text-mint-300">"fokus"</span><span class="text-mist-500">:</span> <span class="text-amber-glow">"Web Development"</span><span class="text-mist-500">,</span>
-  <span class="text-mint-300">"stack"</span><span class="text-mist-500">:</span> <span class="text-mist-500">[</span><span class="text-amber-glow">"Laravel"</span><span class="text-mist-500">,</span> <span class="text-amber-glow">"Node.js"</span><span class="text-mist-500">,</span> <span class="text-amber-glow">"React"</span><span class="text-mist-500">,</span> <span class="text-amber-glow">"Tailwind"</span><span class="text-mist-500">],</span>
-  <span class="text-mint-300">"sedang"</span><span class="text-mist-500">:</span> <span class="text-amber-glow">"Eksplorasi data, AI &amp; tools"</span><span class="text-mist-500">,</span>
-  <span class="text-mint-300">"prinsip"</span><span class="text-mist-500">:</span> <span class="text-amber-glow">"Bangun, ukur, perbaiki."</span>
-<span class="text-mist-500">}</span></code></pre>
+
+              <div class="relative min-h-[27rem] flex-1 overflow-hidden sm:min-h-[31rem] lg:min-h-[29rem]">
+                <div class="avatar-fallback text-[7rem] tracking-tighter opacity-80" aria-hidden="true">FR</div>
+                <img
+                  src="assets/profile.jpg"
+                  alt="Foto Farid Rahmatillah memakai kaus hitam di depan bangunan putih"
+                  width="720"
+                  height="1280"
+                  loading="lazy"
+                  decoding="async"
+                  class="absolute inset-0 h-full w-full object-cover object-[50%_24%] transition-transform duration-700 ease-out group-hover:scale-[1.035]"
+                  onerror="this.remove()"
+                />
+                <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-ink-950 via-ink-950/40 to-transparent" aria-hidden="true"></div>
+                <div class="pointer-events-none absolute inset-x-0 top-0 h-24 bg-gradient-to-b from-ink-950/55 to-transparent" aria-hidden="true"></div>
+
+                <div class="absolute left-4 top-4 flex flex-wrap gap-2">
+                  <span class="badge badge-mint">
+                    <span class="pulse-dot" aria-hidden="true"></span>
+                    Terbuka untuk kolaborasi
+                  </span>
+                </div>
+
+                <div class="absolute inset-x-0 bottom-0 p-5 sm:p-6">
+                  <p class="font-mono text-[10.5px] uppercase tracking-[0.2em] text-mint-300">// profile.jpg</p>
+                  <h3 class="mt-1.5 text-2xl font-bold tracking-tight text-mist-50 sm:text-[1.75rem]">Farid Rahmatillah</h3>
+                  <p class="mt-1 font-mono text-[11px] text-mist-300 sm:text-xs">Mahasiswa Ilmu Komputer · Web Developer</p>
+                  <div class="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1.5 font-mono text-[10.5px] text-mist-400">
+                    <span class="inline-flex items-center gap-1.5">
+                      <svg viewBox="0 0 24 24" class="h-3.5 w-3.5 text-mint-400" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z" />
+                        <circle cx="12" cy="10" r="2.5" />
+                      </svg>
+                      Indonesia · UTC+7
+                    </span>
+                    <span class="inline-flex items-center gap-1.5">
+                      <svg viewBox="0 0 24 24" class="h-3.5 w-3.5 text-mint-400" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="8.5" />
+                        <circle cx="12" cy="12" r="4" />
+                        <path d="M12 3.5v3M12 17.5v3M3.5 12h3M17.5 12h3" />
+                      </svg>
+                      Fokus: Web Development
+                    </span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between gap-3 border-t border-ink-800 bg-ink-950/50 px-4 py-3 font-mono text-[10.5px]">
+                <span class="text-mist-500">status: <span class="text-mint-300">aktif belajar &amp; membangun</span></span>
+                <span class="text-mist-500" aria-hidden="true">FR / 2026</span>
+              </div>
+            </article>
+
+            <!-- bio + now -->
+            <div class="flex flex-col justify-center lg:col-span-7">
+              <div class="reveal space-y-4 text-[15px] leading-relaxed text-mist-300 sm:text-base">
+                <p>
+                  Aku <strong class="font-semibold text-mist-100">Farid Rahmatillah</strong>, mahasiswa Ilmu Komputer yang paling
+                  suka saat sebuah ide berhasil jadi aplikasi yang beneran jalan. Dari halaman statis, React, API Node.js, sampai
+                  aplikasi Laravel dengan database dan Docker — semuanya aku coba biar paham alurnya dari ujung ke ujung.
+                </p>
+                <p>
+                  Selain bikin fitur, aku peduli sama hal-hal kecil yang bikin project terasa matang: struktur kode yang rapi,
+                  keamanan API key, dokumentasi yang jelas, dan pengalaman pengguna. Aku juga nyaman kerja tim — beberapa
+                  project kuliah dikerjakan bareng teman dengan pembagian tugas yang jelas.
+                </p>
+                <p>
+                  Buatku, <em class="not-italic text-mist-100">“masih eksplorasi”</em> bukan berarti belum punya arah. Aku sedang
+                  melebarkan fokus dari web development ke data, AI, dan tools — dan portofolio ini jadi catatan perjalanannya.
+                </p>
+              </div>
+
+              <div class="reveal spotlight mt-8 overflow-hidden rounded-2xl border border-ink-700 bg-ink-900/70" style="--reveal-delay: 120ms">
+                <div class="flex flex-wrap items-center justify-between gap-2 border-b border-ink-800 bg-ink-850/70 px-5 py-3 font-mono text-xs">
+                  <p class="text-mist-300">
+                    <span class="font-semibold text-mist-50">Sekarang</span>
+                    <span class="mx-1.5 text-mist-500">//</span>
+                    <span class="text-mint-400">$</span> cat sekarang.txt
+                  </p>
+                  <p class="text-[10.5px] text-mist-500">// live snapshot</p>
+                </div>
+                <div class="grid divide-y divide-ink-800 sm:grid-cols-3 sm:divide-x sm:divide-y-0">
+                  <div class="p-5">
+                    <p class="flex items-center gap-2 font-mono text-[10.5px] uppercase tracking-[0.15em] text-mint-300">
+                      <span class="h-1.5 w-1.5 rounded-full bg-mint-400" aria-hidden="true"></span>
+                      Lagi dibangun
+                    </p>
+                    <p class="mt-2 text-sm leading-relaxed text-mist-300">
+                      Portofolio ini, <span class="text-mist-100">GempaWatch</span>, <span class="text-mist-100">TypeRush</span>,
+                      dan <span class="text-mist-100">gitreport</span>.
+                    </p>
+                  </div>
+                  <div class="p-5">
+                    <p class="flex items-center gap-2 font-mono text-[10.5px] uppercase tracking-[0.15em] text-sky-glow">
+                      <span class="h-1.5 w-1.5 rounded-full bg-sky-glow" aria-hidden="true"></span>
+                      Lagi dipelajari
+                    </p>
+                    <p class="mt-2 text-sm leading-relaxed text-mist-300">
+                      Data visualization, API publik, dan integrasi AI.
+                    </p>
+                  </div>
+                  <div class="p-5">
+                    <p class="flex items-center gap-2 font-mono text-[10.5px] uppercase tracking-[0.15em] text-amber-glow">
+                      <span class="h-1.5 w-1.5 rounded-full bg-amber-glow" aria-hidden="true"></span>
+                      Terbuka untuk
+                    </p>
+                    <p class="mt-2 text-sm leading-relaxed text-mist-300">
+                      Magang, kolaborasi tim, dan proyek web.
+                    </p>
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
         </div>
       </section>
 
+
       <!-- ============ SKILLS ============ -->
-      <section id="skills" class="relative scroll-mt-24 border-y border-ink-800 bg-ink-900/40 py-20 md:py-28">
-        <div class="mx-auto w-full max-w-6xl px-6">
-          <div class="reveal">
-            <p class="font-mono text-sm text-mint-400"><span class="text-mist-500">~/</span>skills</p>
-            <h2 class="mt-3 text-3xl font-bold tracking-tight text-mist-50 md:text-4xl">Alat kerja sehari-hari.</h2>
-            <p class="mt-4 max-w-2xl text-base leading-relaxed text-mist-400">
-              Stack yang pernah aku pakai buat bikin project beneran — bukan sekadar daftar panjang tanpa konteks.
-            </p>
+      <section id="skills" class="relative scroll-mt-24 overflow-hidden border-y border-ink-800 bg-ink-900/30 py-20 md:py-28">
+        <div class="bg-dots pointer-events-none absolute inset-0 opacity-25" style="mask-image: radial-gradient(ellipse 70% 55% at 50% 0%, #000, transparent)" aria-hidden="true"></div>
+        <div class="relative mx-auto w-full max-w-6xl px-6">
+          <div class="reveal flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+            <div>
+              <p class="section-tag">
+                <span class="text-mint-400">~/</span>skills
+                <span class="section-rule" aria-hidden="true"></span>
+                02
+              </p>
+              <h2 class="mt-3 text-3xl font-bold tracking-tight text-mist-50 sm:text-4xl">Alat kerja sehari-hari.</h2>
+              <p class="mt-4 max-w-2xl text-base leading-relaxed text-mist-400">
+                Stack yang pernah aku pakai buat bikin project beneran — bukan sekadar daftar panjang tanpa konteks.
+              </p>
+            </div>
+            <p class="hidden font-mono text-[11px] text-mist-500 sm:block">// 3 kategori · 1 rasa penasaran</p>
           </div>
 
-          <div class="mt-10 grid gap-5 md:grid-cols-3">
+          <div class="mt-10 grid gap-5 lg:grid-cols-12">
             <!-- frontend -->
-            <article class="reveal lift flex flex-col rounded-2xl border border-ink-700 bg-ink-900/70 p-6">
-              <div class="flex items-center justify-between font-mono text-xs">
-                <span class="text-mint-400">frontend/</span>
-                <span class="text-mist-500">01</span>
+            <article class="reveal bento-card spotlight bg-gradient-to-br from-mint-400/[0.06] via-transparent to-transparent lg:col-span-5">
+              <div class="flex items-start justify-between gap-4">
+                <span class="icon-tile" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="4" width="18" height="16" rx="2.5" />
+                    <path d="M3 9h18M7 6.5h.01M10 6.5h.01M13 6.5h.01" />
+                    <path d="M7 13h5M7 16.5h8" />
+                  </svg>
+                </span>
+                <div class="text-right">
+                  <p class="bento-num">01 / 03</p>
+                  <p class="mt-1 font-mono text-[10.5px] uppercase tracking-[0.16em] text-mint-300">frontend/</p>
+                </div>
               </div>
-              <h3 class="mt-3 text-lg font-semibold tracking-tight text-mist-50">Antarmuka &amp; interaksi</h3>
+
+              <h3 class="mt-6 text-xl font-bold tracking-tight text-mist-50 sm:text-2xl">Antarmuka &amp; interaksi</h3>
               <p class="mt-2 text-sm leading-relaxed text-mist-400">Membangun tampilan yang responsif, rapi, dan enak dipakai.</p>
-              <ul class="mt-5 flex flex-wrap gap-2" aria-label="Skill frontend">
-                <li class="chip">HTML5</li>
-                <li class="chip">CSS3</li>
-                <li class="chip">JavaScript</li>
-                <li class="chip">Leaflet</li>
-                <li class="chip">Tailwind CSS</li>
-                <li class="chip">React</li>
-                <li class="chip">Vite</li>
-                <li class="chip">React Router</li>
-                <li class="chip">Axios</li>
+
+              <ul class="mt-6 flex flex-wrap gap-2" aria-label="Skill frontend">
+                <li class="chip"><span class="chip-key" aria-hidden="true">H5</span>HTML5</li>
+                <li class="chip"><span class="chip-key" aria-hidden="true">C3</span>CSS3</li>
+                <li class="chip"><span class="chip-key" aria-hidden="true">JS</span>JavaScript</li>
+                <li class="chip"><span class="chip-key" aria-hidden="true">Lf</span>Leaflet</li>
+                <li class="chip"><span class="chip-key" aria-hidden="true">Tw</span>Tailwind CSS</li>
+                <li class="chip"><span class="chip-key" aria-hidden="true">Re</span>React</li>
+                <li class="chip"><span class="chip-key" aria-hidden="true">Vi</span>Vite</li>
+                <li class="chip"><span class="chip-key" aria-hidden="true">RR</span>React Router</li>
+                <li class="chip"><span class="chip-key" aria-hidden="true">Ax</span>Axios</li>
               </ul>
+
+              <div class="mt-auto pt-6">
+                <div class="flex items-center justify-between gap-3 border-t border-ink-800/80 pt-4 font-mono text-[10.5px] text-mist-500">
+                  <span>9 skill</span>
+                  <span class="text-mint-400/80">// tampilan</span>
+                </div>
+              </div>
             </article>
 
             <!-- backend -->
-            <article class="reveal lift flex flex-col rounded-2xl border border-ink-700 bg-ink-900/70 p-6" style="--reveal-delay: 100ms">
-              <div class="flex items-center justify-between font-mono text-xs">
-                <span class="text-mint-400">backend/</span>
-                <span class="text-mist-500">02</span>
+            <article class="reveal bento-card spotlight bg-gradient-to-br from-amber-glow/[0.05] via-transparent to-transparent lg:col-span-4" style="--reveal-delay: 90ms">
+              <div class="flex items-start justify-between gap-4">
+                <span class="icon-tile icon-tile-amber" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="4" y="4" width="16" height="6.5" rx="2" />
+                    <rect x="4" y="13.5" width="16" height="6.5" rx="2" />
+                    <path d="M8 7.25h.01M8 16.75h.01M12 7.25h4M12 16.75h4" />
+                  </svg>
+                </span>
+                <div class="text-right">
+                  <p class="bento-num">02 / 03</p>
+                  <p class="mt-1 font-mono text-[10.5px] uppercase tracking-[0.16em] text-amber-glow">backend/</p>
+                </div>
               </div>
-              <h3 class="mt-3 text-lg font-semibold tracking-tight text-mist-50">Server, data &amp; AI</h3>
+
+              <h3 class="mt-6 text-xl font-bold tracking-tight text-mist-50 sm:text-2xl">Server, data &amp; AI</h3>
               <p class="mt-2 text-sm leading-relaxed text-mist-400">Logika server, database, dan integrasi model AI.</p>
-              <ul class="mt-5 flex flex-wrap gap-2" aria-label="Skill backend">
-                <li class="chip">PHP</li>
-                <li class="chip">Laravel</li>
-                <li class="chip">Blade</li>
-                <li class="chip">Node.js</li>
-                <li class="chip">Express</li>
-                <li class="chip">MySQL</li>
-                <li class="chip">REST API</li>
-                <li class="chip">Gemini API</li>
+
+              <ul class="mt-6 flex flex-wrap gap-2" aria-label="Skill backend">
+                <li class="chip"><span class="chip-key" aria-hidden="true">PH</span>PHP</li>
+                <li class="chip"><span class="chip-key" aria-hidden="true">Lv</span>Laravel</li>
+                <li class="chip"><span class="chip-key" aria-hidden="true">Bl</span>Blade</li>
+                <li class="chip"><span class="chip-key" aria-hidden="true">No</span>Node.js</li>
+                <li class="chip"><span class="chip-key" aria-hidden="true">Ex</span>Express</li>
+                <li class="chip"><span class="chip-key" aria-hidden="true">My</span>MySQL</li>
+                <li class="chip"><span class="chip-key" aria-hidden="true">API</span>REST API</li>
+                <li class="chip"><span class="chip-key" aria-hidden="true">Ge</span>Gemini API</li>
               </ul>
+
+              <div class="mt-auto pt-6">
+                <div class="flex items-center justify-between gap-3 border-t border-ink-800/80 pt-4 font-mono text-[10.5px] text-mist-500">
+                  <span>8 skill</span>
+                  <span class="text-amber-glow/80">// logika</span>
+                </div>
+              </div>
             </article>
 
             <!-- tools -->
-            <article class="reveal lift flex flex-col rounded-2xl border border-ink-700 bg-ink-900/70 p-6" style="--reveal-delay: 200ms">
-              <div class="flex items-center justify-between font-mono text-xs">
-                <span class="text-mint-400">tools/</span>
-                <span class="text-mist-500">03</span>
+            <article class="reveal bento-card spotlight bg-gradient-to-br from-sky-glow/[0.06] via-transparent to-transparent lg:col-span-3" style="--reveal-delay: 180ms">
+              <div class="flex items-start justify-between gap-4">
+                <span class="icon-tile icon-tile-sky" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M6 3v6a4 4 0 0 0 4 4h4a4 4 0 0 1 4 4v4" />
+                    <circle cx="6" cy="4.5" r="1.8" />
+                    <circle cx="18" cy="19.5" r="1.8" />
+                    <circle cx="12" cy="13" r="1.8" />
+                  </svg>
+                </span>
+                <div class="text-right">
+                  <p class="bento-num">03 / 03</p>
+                  <p class="mt-1 font-mono text-[10.5px] uppercase tracking-[0.16em] text-sky-glow">tools/</p>
+                </div>
               </div>
-              <h3 class="mt-3 text-lg font-semibold tracking-tight text-mist-50">Tools &amp; cara kerja</h3>
-              <p class="mt-2 text-sm leading-relaxed text-mist-400">Pendukung biar pengerjaan dan kolaborasi lebih rapi.</p>
-              <ul class="mt-5 flex flex-wrap gap-2" aria-label="Tools dan cara kerja">
-                <li class="chip">Git</li>
-                <li class="chip">GitHub</li>
-                <li class="chip">Docker</li>
-                <li class="chip">Composer</li>
-                <li class="chip">npm</li>
-                <li class="chip">Integrasi AI</li>
-              </ul>
-            </article>
-          </div>
 
-          <div class="reveal mt-6 flex flex-col gap-2 rounded-xl border border-dashed border-ink-600 bg-ink-900/50 px-5 py-4 font-mono text-xs text-mist-400 sm:flex-row sm:items-center sm:gap-3">
-            <span class="text-mint-400">$ sedang-dieksplorasi</span>
-            <span aria-hidden="true" class="hidden text-mist-500 sm:inline">→</span>
-            <span>data visualization · API publik · CLI tools · integrasi AI</span>
+              <h3 class="mt-6 text-xl font-bold tracking-tight text-mist-50 sm:text-2xl">Tools &amp; cara kerja</h3>
+              <p class="mt-2 text-sm leading-relaxed text-mist-400">Pendukung biar pengerjaan dan kolaborasi lebih rapi.</p>
+
+              <ul class="mt-6 flex flex-wrap gap-2" aria-label="Tools dan cara kerja">
+                <li class="chip"><span class="chip-key" aria-hidden="true">Git</span>Git</li>
+                <li class="chip"><span class="chip-key" aria-hidden="true">GH</span>GitHub</li>
+                <li class="chip"><span class="chip-key" aria-hidden="true">Do</span>Docker</li>
+                <li class="chip"><span class="chip-key" aria-hidden="true">Co</span>Composer</li>
+                <li class="chip"><span class="chip-key" aria-hidden="true">npm</span>npm</li>
+                <li class="chip"><span class="chip-key" aria-hidden="true">AI</span>Integrasi AI</li>
+              </ul>
+
+              <div class="mt-auto pt-6">
+                <div class="flex items-center justify-between gap-3 border-t border-ink-800/80 pt-4 font-mono text-[10.5px] text-mist-500">
+                  <span>6 skill</span>
+                  <span class="text-sky-glow/80">// alur kerja</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- exploration -->
+            <article class="reveal spotlight overflow-hidden rounded-[1.6rem] border border-ink-700/90 bg-ink-900/60 lg:col-span-12" style="--reveal-delay: 120ms">
+              <div class="grid lg:grid-cols-[0.72fr_1.28fr]">
+                <div class="relative overflow-hidden border-b border-ink-800 p-6 sm:p-7 lg:border-b-0 lg:border-r">
+                  <div class="pointer-events-none absolute -bottom-24 -left-16 h-56 w-56 rounded-full bg-mint-500/10 blur-3xl" aria-hidden="true"></div>
+                  <div class="relative">
+                    <p class="font-mono text-xs text-mint-400"><span class="text-mist-500">$</span> sedang-dieksplorasi</p>
+                    <h3 class="mt-3 text-xl font-bold tracking-tight text-mist-50 sm:text-2xl">Di luar web app</h3>
+                    <p class="mt-2 max-w-sm text-sm leading-relaxed text-mist-400">
+                      Rasa penasaran yang bikin aku terus belajar hal baru — dari data sampai tools terminal.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="grid gap-3 p-5 sm:grid-cols-2 sm:p-6">
+                  <div class="group/tile flex items-center gap-3.5 rounded-2xl border border-ink-800 bg-ink-950/50 p-4 transition-colors duration-300 hover:border-mint-400/30">
+                    <span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl border border-ink-700 bg-ink-900 text-mint-300 transition-colors duration-300 group-hover/tile:border-mint-400/30" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" class="h-[1.125rem] w-[1.125rem]" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M4 20V10M10 20V4M16 20v-7M21 20H3" />
+                      </svg>
+                    </span>
+                    <div class="min-w-0">
+                      <p class="font-mono text-xs text-mist-100">data visualization</p>
+                      <p class="mt-1 font-mono text-[10px] uppercase tracking-[0.12em] text-mist-500">data · chart</p>
+                    </div>
+                  </div>
+
+                  <div class="group/tile flex items-center gap-3.5 rounded-2xl border border-ink-800 bg-ink-950/50 p-4 transition-colors duration-300 hover:border-sky-glow/30">
+                    <span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl border border-ink-700 bg-ink-900 text-sky-glow transition-colors duration-300 group-hover/tile:border-sky-glow/30" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" class="h-[1.125rem] w-[1.125rem]" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="9" />
+                        <path d="M3 12h18M12 3c2.6 2.6 2.6 15.4 0 18M12 3c-2.6 2.6-2.6 15.4 0 18" />
+                      </svg>
+                    </span>
+                    <div class="min-w-0">
+                      <p class="font-mono text-xs text-mist-100">API publik</p>
+                      <p class="mt-1 font-mono text-[10px] uppercase tracking-[0.12em] text-mist-500">fetch · JSON</p>
+                    </div>
+                  </div>
+
+                  <div class="group/tile flex items-center gap-3.5 rounded-2xl border border-ink-800 bg-ink-950/50 p-4 transition-colors duration-300 hover:border-amber-glow/30">
+                    <span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl border border-ink-700 bg-ink-900 text-amber-glow transition-colors duration-300 group-hover/tile:border-amber-glow/30" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" class="h-[1.125rem] w-[1.125rem]" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="4" width="18" height="16" rx="2.5" />
+                        <path d="m7 9 3 3-3 3M12.5 15H17" />
+                      </svg>
+                    </span>
+                    <div class="min-w-0">
+                      <p class="font-mono text-xs text-mist-100">CLI tools</p>
+                      <p class="mt-1 font-mono text-[10px] uppercase tracking-[0.12em] text-mist-500">node · terminal</p>
+                    </div>
+                  </div>
+
+                  <div class="group/tile flex items-center gap-3.5 rounded-2xl border border-ink-800 bg-ink-950/50 p-4 transition-colors duration-300 hover:border-mint-400/30">
+                    <span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl border border-ink-700 bg-ink-900 text-mint-300 transition-colors duration-300 group-hover/tile:border-mint-400/30" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" class="h-[1.125rem] w-[1.125rem]" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 3.5l1.7 4.4 4.4 1.7-4.4 1.7L12 15.7l-1.7-4.4-4.4-1.7 4.4-1.7L12 3.5Z" />
+                        <path d="M18.5 15.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8.8-2ZM5 15.5l.7 1.8 1.8.7-1.8.7L5 20.5l-.7-1.8-1.8-.7 1.8-.7L5 15.5Z" />
+                      </svg>
+                    </span>
+                    <div class="min-w-0">
+                      <p class="font-mono text-xs text-mist-100">integrasi AI</p>
+                      <p class="mt-1 font-mono text-[10px] uppercase tracking-[0.12em] text-mist-500">prompt · model</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
           </div>
         </div>
       </section>
 
+
       <!-- ============ PROJECTS ============ -->
       <section id="projects" class="relative scroll-mt-24 py-20 md:py-28">
-        <div class="mx-auto w-full max-w-6xl px-6">
-          <div class="reveal">
-            <p class="font-mono text-sm text-mint-400"><span class="text-mist-500">~/</span>projects</p>
-            <h2 class="mt-3 text-3xl font-bold tracking-tight text-mist-50 md:text-4xl">Yang udah aku bangun.</h2>
-            <p class="mt-4 max-w-2xl text-base leading-relaxed text-mist-400">
-              Dua project unggulan, lalu beberapa eksperimen dan project kuliah yang jadi fondasinya.
-            </p>
+        <div class="pointer-events-none absolute right-0 top-24 h-[26rem] w-[26rem] rounded-full bg-mint-500/[0.05] blur-[110px]" aria-hidden="true"></div>
+        <div class="relative mx-auto w-full max-w-6xl px-6">
+          <div class="reveal flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+            <div>
+              <p class="section-tag">
+                <span class="text-mint-400">~/</span>projects
+                <span class="section-rule" aria-hidden="true"></span>
+                03
+              </p>
+              <h2 class="mt-3 text-3xl font-bold tracking-tight text-mist-50 sm:text-4xl">Yang udah aku bangun.</h2>
+              <p class="mt-4 max-w-2xl text-base leading-relaxed text-mist-400">
+                Dua project unggulan, lalu beberapa eksperimen dan project kuliah yang jadi fondasinya.
+              </p>
+            </div>
+            <p class="hidden font-mono text-[11px] text-mist-500 sm:block">// 8 project · 2 unggulan · 3 baru</p>
           </div>
 
           <!-- featured -->
-          <div class="mt-12 space-y-8">
+          <div class="mt-12 space-y-6">
             <!-- InventaHub -->
-            <article class="reveal lift group overflow-hidden rounded-2xl border border-ink-700 bg-ink-900/70">
-              <div class="grid lg:grid-cols-[1.02fr_0.98fr]">
-                <div class="relative flex aspect-[16/10] items-center justify-center overflow-hidden border-b border-ink-800 bg-gradient-to-br from-[#0b1613] to-[#050908] lg:aspect-auto lg:border-b-0 lg:border-r">
+            <article class="reveal spotlight group relative overflow-hidden rounded-[1.75rem] border border-ink-700/90 bg-ink-900/60">
+              <div class="grid lg:grid-cols-[1.08fr_0.92fr]">
+                <div class="relative flex items-center justify-center overflow-hidden border-b border-ink-800 bg-gradient-to-br from-[#0c1a15] via-[#07100c] to-[#050908] p-5 sm:p-8 lg:border-b-0 lg:border-r lg:p-10">
+                  <div class="bg-dots pointer-events-none absolute inset-0 opacity-30" aria-hidden="true"></div>
+                  <div class="pointer-events-none absolute -left-20 -top-20 h-64 w-64 rounded-full bg-mint-500/15 blur-3xl" aria-hidden="true"></div>
                   <img
                     src="assets/projects/inventahub.svg"
                     alt="Pratinjau dashboard InventaHub dengan sidebar, kartu statistik, dan tabel produk"
-                    class="h-full w-full object-contain transition-transform duration-700 ease-out group-hover:scale-[1.02]"
+                    class="relative w-full rounded-xl shadow-2xl shadow-black/50 ring-1 ring-white/5 transition-transform duration-700 ease-out group-hover:-rotate-[0.5deg] group-hover:scale-[1.025]"
                     width="1200"
                     height="750"
                     loading="lazy"
+                    decoding="async"
                   />
                 </div>
-                <div class="flex flex-col p-7 sm:p-9">
-                  <div class="flex flex-wrap items-center gap-3">
-                    <span class="inline-flex items-center gap-1.5 rounded-full border border-mint-400/30 bg-mint-400/10 px-2.5 py-1 font-mono text-[10.5px] font-medium uppercase tracking-[0.14em] text-mint-300">
-                      <span class="h-1.5 w-1.5 rounded-full bg-mint-400" aria-hidden="true"></span>Featured
-                    </span>
-                    <span class="font-mono text-[11px] uppercase tracking-[0.14em] text-mist-500">Fullstack Web App</span>
+
+                <div class="flex flex-col p-7 sm:p-9 lg:p-10">
+                  <div class="flex items-start justify-between gap-4">
+                    <div class="flex flex-wrap items-center gap-2.5">
+                      <span class="badge badge-mint">
+                        <span class="h-1.5 w-1.5 rounded-full bg-mint-400" aria-hidden="true"></span>
+                        Featured
+                      </span>
+                      <span class="font-mono text-[10.5px] uppercase tracking-[0.15em] text-mist-500">Fullstack Web App</span>
+                    </div>
+                    <span class="font-mono text-4xl font-bold leading-none tracking-tighter text-mint-400/25 select-none" aria-hidden="true">01</span>
                   </div>
 
-                  <h3 class="mt-4 text-2xl font-bold tracking-tight text-mist-50 sm:text-3xl">
+                  <h3 class="mt-5 text-3xl font-bold tracking-tight text-mist-50 sm:text-4xl">
                     InventaHub
-                    <span class="mt-1 block font-mono text-sm font-medium text-mist-400">GudangKita — manajemen stok gudang</span>
+                    <span class="mt-2 block font-mono text-sm font-medium text-mist-400">GudangKita — manajemen stok gudang</span>
                   </h3>
 
                   <p class="mt-4 text-sm leading-relaxed text-mist-300 sm:text-[15px]">
@@ -434,35 +741,41 @@
                     pembatasan peran admin dan staff.
                   </p>
 
-                  <ul class="mt-5 space-y-2.5 text-sm text-mist-300">
-                    <li class="flex gap-2.5">
-                      <span class="mt-px font-mono text-mint-400" aria-hidden="true">▹</span>
+                  <ul class="mt-6 space-y-3 text-sm leading-relaxed text-mist-300">
+                    <li class="flex gap-3">
+                      <span class="mt-0.5 grid h-[1.15rem] w-[1.15rem] shrink-0 place-items-center rounded-full border border-mint-400/25 bg-mint-400/10 text-mint-300" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" class="h-3 w-3" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4.5 4.5L19 7" /></svg>
+                      </span>
                       <span>Kontrol akses admin &amp; staff, soft delete, dan aturan stok yang konsisten.</span>
                     </li>
-                    <li class="flex gap-2.5">
-                      <span class="mt-px font-mono text-mint-400" aria-hidden="true">▹</span>
+                    <li class="flex gap-3">
+                      <span class="mt-0.5 grid h-[1.15rem] w-[1.15rem] shrink-0 place-items-center rounded-full border border-mint-400/25 bg-mint-400/10 text-mint-300" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" class="h-3 w-3" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4.5 4.5L19 7" /></svg>
+                      </span>
                       <span>Transaksi barang masuk/keluar dan stok opname yang menyesuaikan stok secara atomik.</span>
                     </li>
-                    <li class="flex gap-2.5">
-                      <span class="mt-px font-mono text-mint-400" aria-hidden="true">▹</span>
+                    <li class="flex gap-3">
+                      <span class="mt-0.5 grid h-[1.15rem] w-[1.15rem] shrink-0 place-items-center rounded-full border border-mint-400/25 bg-mint-400/10 text-mint-300" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" class="h-3 w-3" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4.5 4.5L19 7" /></svg>
+                      </span>
                       <span>Siap dijalankan lokal dengan Docker, MySQL, dan seeder akun demo.</span>
                     </li>
                   </ul>
 
                   <div class="mt-auto pt-6">
                     <ul class="flex flex-wrap gap-1.5" aria-label="Teknologi yang dipakai">
-                      <li class="chip">Laravel</li>
-                      <li class="chip">PHP</li>
-                      <li class="chip">Blade</li>
-                      <li class="chip">MySQL</li>
-                      <li class="chip">Docker</li>
+                      <li class="chip chip-sm">Laravel</li>
+                      <li class="chip chip-sm">PHP</li>
+                      <li class="chip chip-sm">Blade</li>
+                      <li class="chip chip-sm">MySQL</li>
+                      <li class="chip chip-sm">Docker</li>
                     </ul>
-                    <div class="mt-5 flex flex-wrap items-center gap-x-6 gap-y-3 border-t border-ink-800 pt-5">
+                    <div class="mt-6 flex flex-wrap items-center justify-between gap-4 border-t border-ink-800 pt-5">
                       <a
                         href="https://github.com/faridrahmatillah/InventaHub"
                         target="_blank"
                         rel="noopener noreferrer"
-                        class="inline-flex items-center gap-2 font-mono text-sm font-medium text-mist-100 transition-colors hover:text-mint-300"
+                        class="inline-flex items-center gap-2 font-mono text-sm font-semibold text-mist-50 transition-colors hover:text-mint-300"
                       >
                         <svg viewBox="0 0 24 24" class="h-4 w-4" aria-hidden="true">
                           <path
@@ -471,8 +784,9 @@
                           />
                         </svg>
                         Lihat Kode
+                        <svg viewBox="0 0 24 24" class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7m0 0H8m9 0v9" /></svg>
                       </a>
-                      <span class="font-mono text-xs text-mist-500">// backend · database · docker</span>
+                      <span class="font-mono text-[10.5px] text-mist-500">// backend · database · docker</span>
                     </div>
                   </div>
                 </div>
@@ -480,29 +794,37 @@
             </article>
 
             <!-- Smart-Chef-AI -->
-            <article class="reveal lift group overflow-hidden rounded-2xl border border-ink-700 bg-ink-900/70" style="--reveal-delay: 100ms">
-              <div class="grid lg:grid-cols-[0.98fr_1.02fr]">
-                <div class="relative order-1 flex aspect-[16/10] items-center justify-center overflow-hidden border-b border-ink-800 bg-gradient-to-br from-[#100f0a] to-[#060807] lg:order-2 lg:aspect-auto lg:border-b-0 lg:border-l">
+            <article class="reveal spotlight group relative overflow-hidden rounded-[1.75rem] border border-ink-700/90 bg-ink-900/60" style="--reveal-delay: 100ms">
+              <div class="grid lg:grid-cols-[0.92fr_1.08fr]">
+                <div class="relative order-1 flex items-center justify-center overflow-hidden border-b border-ink-800 bg-gradient-to-br from-[#15110a] via-[#0b0c09] to-[#050908] p-5 sm:p-8 lg:order-2 lg:border-b-0 lg:border-l lg:p-10">
+                  <div class="bg-dots pointer-events-none absolute inset-0 opacity-25" aria-hidden="true"></div>
+                  <div class="pointer-events-none absolute -right-20 -top-20 h-64 w-64 rounded-full bg-amber-glow/10 blur-3xl" aria-hidden="true"></div>
                   <img
                     src="assets/projects/smart-chef-ai.svg"
                     alt="Pratinjau antarmuka Smart Chef AI dengan input bahan makanan dan kartu resep dari AI"
-                    class="h-full w-full object-contain transition-transform duration-700 ease-out group-hover:scale-[1.02]"
+                    class="relative w-full rounded-xl shadow-2xl shadow-black/50 ring-1 ring-white/5 transition-transform duration-700 ease-out group-hover:rotate-[0.5deg] group-hover:scale-[1.025]"
                     width="1200"
                     height="750"
                     loading="lazy"
+                    decoding="async"
                   />
                 </div>
-                <div class="order-2 flex flex-col p-7 sm:p-9 lg:order-1">
-                  <div class="flex flex-wrap items-center gap-3">
-                    <span class="inline-flex items-center gap-1.5 rounded-full border border-amber-glow/30 bg-amber-glow/10 px-2.5 py-1 font-mono text-[10.5px] font-medium uppercase tracking-[0.14em] text-amber-glow">
-                      <span class="h-1.5 w-1.5 rounded-full bg-amber-glow" aria-hidden="true"></span>Featured
-                    </span>
-                    <span class="font-mono text-[11px] uppercase tracking-[0.14em] text-mist-500">AI Web App</span>
+
+                <div class="order-2 flex flex-col p-7 sm:p-9 lg:order-1 lg:p-10">
+                  <div class="flex items-start justify-between gap-4">
+                    <div class="flex flex-wrap items-center gap-2.5">
+                      <span class="badge badge-amber">
+                        <span class="h-1.5 w-1.5 rounded-full bg-amber-glow" aria-hidden="true"></span>
+                        Featured
+                      </span>
+                      <span class="font-mono text-[10.5px] uppercase tracking-[0.15em] text-mist-500">AI Web App</span>
+                    </div>
+                    <span class="font-mono text-4xl font-bold leading-none tracking-tighter text-amber-glow/25 select-none" aria-hidden="true">02</span>
                   </div>
 
-                  <h3 class="mt-4 text-2xl font-bold tracking-tight text-mist-50 sm:text-3xl">
+                  <h3 class="mt-5 text-3xl font-bold tracking-tight text-mist-50 sm:text-4xl">
                     Smart-Chef-AI
-                    <span class="mt-1 block font-mono text-sm font-medium text-mist-400">Asisten koki pribadi bertenaga Gemini</span>
+                    <span class="mt-2 block font-mono text-sm font-medium text-mist-400">Asisten koki pribadi bertenaga Gemini</span>
                   </h3>
 
                   <p class="mt-4 text-sm leading-relaxed text-mist-300 sm:text-[15px]">
@@ -510,35 +832,41 @@
                     estimasi waktu, tingkat kesulitan, dan langkah memasak. Dibangun dengan arsitektur client–server yang aman.
                   </p>
 
-                  <ul class="mt-5 space-y-2.5 text-sm text-mist-300">
-                    <li class="flex gap-2.5">
-                      <span class="mt-px font-mono text-amber-glow" aria-hidden="true">▹</span>
+                  <ul class="mt-6 space-y-3 text-sm leading-relaxed text-mist-300">
+                    <li class="flex gap-3">
+                      <span class="mt-0.5 grid h-[1.15rem] w-[1.15rem] shrink-0 place-items-center rounded-full border border-amber-glow/25 bg-amber-glow/10 text-amber-glow" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" class="h-3 w-3" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4.5 4.5L19 7" /></svg>
+                      </span>
                       <span>Input multimodal: teks bahan makanan dan foto (vision).</span>
                     </li>
-                    <li class="flex gap-2.5">
-                      <span class="mt-px font-mono text-amber-glow" aria-hidden="true">▹</span>
+                    <li class="flex gap-3">
+                      <span class="mt-0.5 grid h-[1.15rem] w-[1.15rem] shrink-0 place-items-center rounded-full border border-amber-glow/25 bg-amber-glow/10 text-amber-glow" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" class="h-3 w-3" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4.5 4.5L19 7" /></svg>
+                      </span>
                       <span>API key aman di backend Express, tidak pernah terekspos ke browser.</span>
                     </li>
-                    <li class="flex gap-2.5">
-                      <span class="mt-px font-mono text-amber-glow" aria-hidden="true">▹</span>
+                    <li class="flex gap-3">
+                      <span class="mt-0.5 grid h-[1.15rem] w-[1.15rem] shrink-0 place-items-center rounded-full border border-amber-glow/25 bg-amber-glow/10 text-amber-glow" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" class="h-3 w-3" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4.5 4.5L19 7" /></svg>
+                      </span>
                       <span>Output resep terstruktur (JSON) lewat prompt engineering.</span>
                     </li>
                   </ul>
 
                   <div class="mt-auto pt-6">
                     <ul class="flex flex-wrap gap-1.5" aria-label="Teknologi yang dipakai">
-                      <li class="chip">Node.js</li>
-                      <li class="chip">Express</li>
-                      <li class="chip">Gemini API</li>
-                      <li class="chip">Tailwind CSS</li>
-                      <li class="chip">JavaScript</li>
+                      <li class="chip chip-sm">Node.js</li>
+                      <li class="chip chip-sm">Express</li>
+                      <li class="chip chip-sm">Gemini API</li>
+                      <li class="chip chip-sm">Tailwind CSS</li>
+                      <li class="chip chip-sm">JavaScript</li>
                     </ul>
-                    <div class="mt-5 flex flex-wrap items-center gap-x-6 gap-y-3 border-t border-ink-800 pt-5">
+                    <div class="mt-6 flex flex-wrap items-center justify-between gap-4 border-t border-ink-800 pt-5">
                       <a
                         href="https://github.com/faridrahmatillah/Smart-Chef-AI"
                         target="_blank"
                         rel="noopener noreferrer"
-                        class="inline-flex items-center gap-2 font-mono text-sm font-medium text-mist-100 transition-colors hover:text-mint-300"
+                        class="inline-flex items-center gap-2 font-mono text-sm font-semibold text-mist-50 transition-colors hover:text-amber-glow"
                       >
                         <svg viewBox="0 0 24 24" class="h-4 w-4" aria-hidden="true">
                           <path
@@ -547,8 +875,9 @@
                           />
                         </svg>
                         Lihat Kode
+                        <svg viewBox="0 0 24 24" class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7m0 0H8m9 0v9" /></svg>
                       </a>
-                      <span class="font-mono text-xs text-mist-500">// generative ai · vision · json mode</span>
+                      <span class="font-mono text-[10.5px] text-mist-500">// generative ai · vision · json mode</span>
                     </div>
                   </div>
                 </div>
@@ -557,72 +886,63 @@
           </div>
 
           <!-- other projects -->
-          <div class="mt-16">
-            <div class="reveal flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
+          <div class="mt-20">
+            <div class="reveal flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
               <div>
-                <h3 class="text-2xl font-bold tracking-tight text-mist-50">Project lainnya</h3>
+                <h3 class="text-2xl font-bold tracking-tight text-mist-50 sm:text-[1.7rem]">Project lainnya</h3>
                 <p class="mt-2 max-w-xl text-sm leading-relaxed text-mist-400 sm:text-base">
                   Eksperimen baru, project kuliah, dan eksperimen React — semuanya bisa dilihat kodenya di GitHub.
                 </p>
               </div>
-              <div class="flex flex-wrap gap-2" role="group" aria-label="Filter project berdasarkan kategori">
-                <button
-                  type="button"
-                  class="filter-btn inline-flex items-center gap-2 rounded-lg border border-ink-600 bg-ink-900/60 px-3 py-1.5 font-mono text-xs text-mist-300 transition-colors hover:border-mint-400/40 hover:text-mint-200"
-                  data-filter="all"
-                  aria-pressed="true"
-                >
-                  Semua <span class="filter-count text-[10px] text-mist-500" data-count-for="all">6</span>
+              <div class="flex flex-wrap items-center gap-2" role="group" aria-label="Filter project berdasarkan kategori">
+                <span class="mr-1 hidden font-mono text-[10px] uppercase tracking-[0.16em] text-mist-500 sm:inline">filter</span>
+                <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">
+                  Semua <span class="filter-count" data-count-for="all">6</span>
                 </button>
-                <button
-                  type="button"
-                  class="filter-btn inline-flex items-center gap-2 rounded-lg border border-ink-600 bg-ink-900/60 px-3 py-1.5 font-mono text-xs text-mist-300 transition-colors hover:border-mint-400/40 hover:text-mint-200"
-                  data-filter="web"
-                  aria-pressed="false"
-                >
-                  Web App <span class="filter-count text-[10px] text-mist-500" data-count-for="web">4</span>
+                <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">
+                  Web App <span class="filter-count" data-count-for="web">4</span>
                 </button>
-                <button
-                  type="button"
-                  class="filter-btn inline-flex items-center gap-2 rounded-lg border border-ink-600 bg-ink-900/60 px-3 py-1.5 font-mono text-xs text-mist-300 transition-colors hover:border-mint-400/40 hover:text-mint-200"
-                  data-filter="data"
-                  aria-pressed="false"
-                >
-                  Data &amp; API <span class="filter-count text-[10px] text-mist-500" data-count-for="data">1</span>
+                <button type="button" class="filter-btn" data-filter="data" aria-pressed="false">
+                  Data &amp; API <span class="filter-count" data-count-for="data">1</span>
                 </button>
-                <button
-                  type="button"
-                  class="filter-btn inline-flex items-center gap-2 rounded-lg border border-ink-600 bg-ink-900/60 px-3 py-1.5 font-mono text-xs text-mist-300 transition-colors hover:border-mint-400/40 hover:text-mint-200"
-                  data-filter="tools"
-                  aria-pressed="false"
-                >
-                  Tools <span class="filter-count text-[10px] text-mist-500" data-count-for="tools">1</span>
+                <button type="button" class="filter-btn" data-filter="tools" aria-pressed="false">
+                  Tools <span class="filter-count" data-count-for="tools">1</span>
                 </button>
               </div>
             </div>
 
             <div id="project-grid" class="mt-8 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
               <!-- GempaWatch -->
-              <article class="reveal lift group flex flex-col overflow-hidden rounded-2xl border border-ink-700 bg-ink-900/70" data-categories="data">
-                <div class="relative overflow-hidden border-b border-ink-800">
+              <article class="reveal spotlight lift group relative flex flex-col overflow-hidden rounded-[1.5rem] border border-ink-700/90 bg-ink-900/60" data-categories="data">
+                <div class="relative aspect-[16/10] overflow-hidden border-b border-ink-800 bg-ink-950">
                   <img
                     src="assets/projects/gempa-watch.svg"
                     alt="Pratinjau dashboard GempaWatch dengan peta gempa dan daftar gempa terbaru"
-                    class="aspect-[16/10] w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]"
+                    class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.06]"
                     width="1200"
                     height="750"
                     loading="lazy"
+                    decoding="async"
                   />
-                  <span class="absolute left-4 top-4 inline-flex items-center gap-1.5 rounded-full border border-ink-600 bg-ink-950/80 px-2.5 py-1 font-mono text-[10.5px] text-mist-200 backdrop-blur">
-                    <span class="h-1.5 w-1.5 rounded-full bg-[#fb923c]" aria-hidden="true"></span>Data &amp; API
-                  </span>
-                  <span class="absolute right-4 top-4 rounded-full border border-amber-glow/30 bg-ink-950/80 px-2 py-1 font-mono text-[10px] uppercase tracking-wider text-amber-glow backdrop-blur">baru</span>
+                  <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-ink-950 via-ink-950/35 to-transparent opacity-95 transition-opacity duration-300 lg:opacity-80 lg:group-hover:opacity-100" aria-hidden="true"></div>
+                  <div class="absolute inset-x-4 top-4 flex items-start justify-between gap-2">
+                    <span class="inline-flex items-center gap-1.5 rounded-full border border-ink-600/80 bg-ink-950/80 px-2.5 py-1 font-mono text-[10px] text-mist-200 backdrop-blur-md">
+                      <span class="h-1.5 w-1.5 rounded-full bg-[#fb923c]" aria-hidden="true"></span>Data &amp; API
+                    </span>
+                    <span class="rounded-full border border-amber-glow/30 bg-ink-950/80 px-2 py-1 font-mono text-[9.5px] uppercase tracking-[0.12em] text-amber-glow backdrop-blur-md">baru</span>
+                  </div>
+                  <div class="absolute inset-x-0 bottom-0 flex items-center gap-2 p-4 transition-all duration-300 lg:pointer-events-none lg:translate-y-2 lg:opacity-0 lg:group-focus-within:pointer-events-auto lg:group-focus-within:translate-y-0 lg:group-focus-within:opacity-100 lg:group-hover:pointer-events-auto lg:group-hover:translate-y-0 lg:group-hover:opacity-100">
+                    <a href="https://faridrahmatillah.github.io/gempa-watch/" target="_blank" rel="noopener noreferrer" class="overlay-btn overlay-btn-primary">
+                      demo <span aria-hidden="true">↗</span>
+                    </a>
+                    <a href="https://github.com/faridrahmatillah/gempa-watch" target="_blank" rel="noopener noreferrer" class="overlay-btn overlay-btn-ghost">
+                      kode
+                    </a>
+                  </div>
                 </div>
                 <div class="flex flex-1 flex-col p-5 sm:p-6">
-                  <div class="flex items-center justify-between gap-3 font-mono text-[11px] text-mist-500">
-                    <span class="truncate text-mint-400">~/projects/gempa-watch</span>
-                  </div>
-                  <h4 class="mt-2.5 text-lg font-semibold tracking-tight text-mist-50">GempaWatch</h4>
+                  <p class="truncate font-mono text-[11px] text-mint-400">~/projects/gempa-watch</p>
+                  <h4 class="mt-2 text-xl font-bold tracking-tight text-mist-50">GempaWatch</h4>
                   <p class="mt-2 flex-1 text-sm leading-relaxed text-mist-400">
                     Dashboard gempa bumi real-time dari feed publik USGS: peta interaktif, statistik harian, filter magnitudo,
                     dan daftar gempa yang bisa diklik.
@@ -634,39 +954,40 @@
                     <li class="chip chip-sm">Leaflet</li>
                     <li class="chip chip-sm">USGS API</li>
                   </ul>
-                  <div class="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-ink-800 pt-4 font-mono text-xs">
-                    <a href="https://github.com/faridrahmatillah/gempa-watch" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-mist-300 transition-colors hover:text-mint-300">
-                      <svg viewBox="0 0 24 24" class="h-3.5 w-3.5" aria-hidden="true"><path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2.16c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
-                      kode
-                    </a>
-                    <a href="https://faridrahmatillah.github.io/gempa-watch/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-mist-300 transition-colors hover:text-mint-300">
-                      demo <span aria-hidden="true">↗</span>
-                    </a>
-                  </div>
                 </div>
               </article>
 
               <!-- TypeRush -->
-              <article class="reveal lift group flex flex-col overflow-hidden rounded-2xl border border-ink-700 bg-ink-900/70" data-categories="web" style="--reveal-delay: 80ms">
-                <div class="relative overflow-hidden border-b border-ink-800">
+              <article class="reveal spotlight lift group relative flex flex-col overflow-hidden rounded-[1.5rem] border border-ink-700/90 bg-ink-900/60" data-categories="web" style="--reveal-delay: 80ms">
+                <div class="relative aspect-[16/10] overflow-hidden border-b border-ink-800 bg-ink-950">
                   <img
                     src="assets/projects/typerush.svg"
                     alt="Pratinjau TypeRush, tes kecepatan mengetik dengan skor WPM dan akurasi"
-                    class="aspect-[16/10] w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]"
+                    class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.06]"
                     width="1200"
                     height="750"
                     loading="lazy"
+                    decoding="async"
                   />
-                  <span class="absolute left-4 top-4 inline-flex items-center gap-1.5 rounded-full border border-ink-600 bg-ink-950/80 px-2.5 py-1 font-mono text-[10.5px] text-mist-200 backdrop-blur">
-                    <span class="h-1.5 w-1.5 rounded-full bg-sky-glow" aria-hidden="true"></span>Web App
-                  </span>
-                  <span class="absolute right-4 top-4 rounded-full border border-amber-glow/30 bg-ink-950/80 px-2 py-1 font-mono text-[10px] uppercase tracking-wider text-amber-glow backdrop-blur">baru</span>
+                  <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-ink-950 via-ink-950/35 to-transparent opacity-95 transition-opacity duration-300 lg:opacity-80 lg:group-hover:opacity-100" aria-hidden="true"></div>
+                  <div class="absolute inset-x-4 top-4 flex items-start justify-between gap-2">
+                    <span class="inline-flex items-center gap-1.5 rounded-full border border-ink-600/80 bg-ink-950/80 px-2.5 py-1 font-mono text-[10px] text-mist-200 backdrop-blur-md">
+                      <span class="h-1.5 w-1.5 rounded-full bg-sky-glow" aria-hidden="true"></span>Web App
+                    </span>
+                    <span class="rounded-full border border-amber-glow/30 bg-ink-950/80 px-2 py-1 font-mono text-[9.5px] uppercase tracking-[0.12em] text-amber-glow backdrop-blur-md">baru</span>
+                  </div>
+                  <div class="absolute inset-x-0 bottom-0 flex items-center gap-2 p-4 transition-all duration-300 lg:pointer-events-none lg:translate-y-2 lg:opacity-0 lg:group-focus-within:pointer-events-auto lg:group-focus-within:translate-y-0 lg:group-focus-within:opacity-100 lg:group-hover:pointer-events-auto lg:group-hover:translate-y-0 lg:group-hover:opacity-100">
+                    <a href="https://faridrahmatillah.github.io/typerush/" target="_blank" rel="noopener noreferrer" class="overlay-btn overlay-btn-primary">
+                      demo <span aria-hidden="true">↗</span>
+                    </a>
+                    <a href="https://github.com/faridrahmatillah/typerush" target="_blank" rel="noopener noreferrer" class="overlay-btn overlay-btn-ghost">
+                      kode
+                    </a>
+                  </div>
                 </div>
                 <div class="flex flex-1 flex-col p-5 sm:p-6">
-                  <div class="flex items-center justify-between gap-3 font-mono text-[11px] text-mist-500">
-                    <span class="truncate text-mint-400">~/projects/typerush</span>
-                  </div>
-                  <h4 class="mt-2.5 text-lg font-semibold tracking-tight text-mist-50">TypeRush</h4>
+                  <p class="truncate font-mono text-[11px] text-mint-400">~/projects/typerush</p>
+                  <h4 class="mt-2 text-xl font-bold tracking-tight text-mist-50">TypeRush</h4>
                   <p class="mt-2 flex-1 text-sm leading-relaxed text-mist-400">
                     Tes kecepatan mengetik dengan mode kata bahasa Indonesia dan potongan kode. Ukur WPM dan akurasi, lalu
                     simpan rekor terbaik di browser.
@@ -677,39 +998,38 @@
                     <li class="chip chip-sm">JavaScript</li>
                     <li class="chip chip-sm">LocalStorage</li>
                   </ul>
-                  <div class="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-ink-800 pt-4 font-mono text-xs">
-                    <a href="https://github.com/faridrahmatillah/typerush" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-mist-300 transition-colors hover:text-mint-300">
-                      <svg viewBox="0 0 24 24" class="h-3.5 w-3.5" aria-hidden="true"><path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2.16c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
-                      kode
-                    </a>
-                    <a href="https://faridrahmatillah.github.io/typerush/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-mist-300 transition-colors hover:text-mint-300">
-                      demo <span aria-hidden="true">↗</span>
-                    </a>
-                  </div>
                 </div>
               </article>
 
               <!-- gitreport -->
-              <article class="reveal lift group flex flex-col overflow-hidden rounded-2xl border border-ink-700 bg-ink-900/70" data-categories="tools" style="--reveal-delay: 160ms">
-                <div class="relative overflow-hidden border-b border-ink-800">
+              <article class="reveal spotlight lift group relative flex flex-col overflow-hidden rounded-[1.5rem] border border-ink-700/90 bg-ink-900/60" data-categories="tools" style="--reveal-delay: 160ms">
+                <div class="relative aspect-[16/10] overflow-hidden border-b border-ink-800 bg-ink-950">
                   <img
                     src="assets/projects/gitreport.svg"
                     alt="Pratinjau output CLI gitreport yang merangkum profil GitHub"
-                    class="aspect-[16/10] w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]"
+                    class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.06]"
                     width="1200"
                     height="750"
                     loading="lazy"
+                    decoding="async"
                   />
-                  <span class="absolute left-4 top-4 inline-flex items-center gap-1.5 rounded-full border border-ink-600 bg-ink-950/80 px-2.5 py-1 font-mono text-[10.5px] text-mist-200 backdrop-blur">
-                    <span class="h-1.5 w-1.5 rounded-full bg-amber-glow" aria-hidden="true"></span>Tools
-                  </span>
-                  <span class="absolute right-4 top-4 rounded-full border border-amber-glow/30 bg-ink-950/80 px-2 py-1 font-mono text-[10px] uppercase tracking-wider text-amber-glow backdrop-blur">baru</span>
+                  <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-ink-950 via-ink-950/35 to-transparent opacity-95 transition-opacity duration-300 lg:opacity-80 lg:group-hover:opacity-100" aria-hidden="true"></div>
+                  <div class="absolute inset-x-4 top-4 flex items-start justify-between gap-2">
+                    <span class="inline-flex items-center gap-1.5 rounded-full border border-ink-600/80 bg-ink-950/80 px-2.5 py-1 font-mono text-[10px] text-mist-200 backdrop-blur-md">
+                      <span class="h-1.5 w-1.5 rounded-full bg-amber-glow" aria-hidden="true"></span>Tools
+                    </span>
+                    <span class="rounded-full border border-amber-glow/30 bg-ink-950/80 px-2 py-1 font-mono text-[9.5px] uppercase tracking-[0.12em] text-amber-glow backdrop-blur-md">baru</span>
+                  </div>
+                  <div class="absolute inset-x-0 bottom-0 flex items-center gap-2.5 p-4 transition-all duration-300 lg:pointer-events-none lg:translate-y-2 lg:opacity-0 lg:group-focus-within:pointer-events-auto lg:group-focus-within:translate-y-0 lg:group-focus-within:opacity-100 lg:group-hover:pointer-events-auto lg:group-hover:translate-y-0 lg:group-hover:opacity-100">
+                    <a href="https://github.com/faridrahmatillah/gitreport" target="_blank" rel="noopener noreferrer" class="overlay-btn overlay-btn-ghost">
+                      kode
+                    </a>
+                    <span class="min-w-0 truncate font-mono text-[10px] text-mist-400">$ node bin/gitreport.js &lt;user&gt;</span>
+                  </div>
                 </div>
                 <div class="flex flex-1 flex-col p-5 sm:p-6">
-                  <div class="flex items-center justify-between gap-3 font-mono text-[11px] text-mist-500">
-                    <span class="truncate text-mint-400">~/projects/gitreport</span>
-                  </div>
-                  <h4 class="mt-2.5 text-lg font-semibold tracking-tight text-mist-50">gitreport</h4>
+                  <p class="truncate font-mono text-[11px] text-mint-400">~/projects/gitreport</p>
+                  <h4 class="mt-2 text-xl font-bold tracking-tight text-mist-50">gitreport</h4>
                   <p class="mt-2 flex-1 text-sm leading-relaxed text-mist-400">
                     CLI Node.js tanpa dependency untuk merangkum profil GitHub langsung dari terminal: bahasa terbanyak, repo
                     populer, dan aktivitas terbaru — bisa diekspor ke Markdown.
@@ -720,36 +1040,37 @@
                     <li class="chip chip-sm">CLI</li>
                     <li class="chip chip-sm">Zero-dep</li>
                   </ul>
-                  <div class="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-ink-800 pt-4 font-mono text-xs">
-                    <a href="https://github.com/faridrahmatillah/gitreport" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-mist-300 transition-colors hover:text-mint-300">
-                      <svg viewBox="0 0 24 24" class="h-3.5 w-3.5" aria-hidden="true"><path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2.16c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
-                      kode
-                    </a>
-                    <span class="font-mono text-[11px] text-mist-500">$ node bin/gitreport.js &lt;user&gt;</span>
-                  </div>
                 </div>
               </article>
 
               <!-- MenuMates -->
-              <article class="reveal lift group flex flex-col overflow-hidden rounded-2xl border border-ink-700 bg-ink-900/70" data-categories="web">
-                <div class="relative overflow-hidden border-b border-ink-800">
+              <article class="reveal spotlight lift group relative flex flex-col overflow-hidden rounded-[1.5rem] border border-ink-700/90 bg-ink-900/60" data-categories="web">
+                <div class="relative aspect-[16/10] overflow-hidden border-b border-ink-800 bg-ink-950">
                   <img
                     src="assets/projects/menumates.svg"
                     alt="Pratinjau MenuMates, website menu planner dengan total kalori dan harga"
-                    class="aspect-[16/10] w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]"
+                    class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.06]"
                     width="1200"
                     height="750"
                     loading="lazy"
+                    decoding="async"
                   />
-                  <span class="absolute left-4 top-4 inline-flex items-center gap-1.5 rounded-full border border-ink-600 bg-ink-950/80 px-2.5 py-1 font-mono text-[10.5px] text-mist-200 backdrop-blur">
-                    <span class="h-1.5 w-1.5 rounded-full bg-sky-glow" aria-hidden="true"></span>Web App
-                  </span>
+                  <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-ink-950 via-ink-950/35 to-transparent opacity-90 transition-opacity duration-300 lg:opacity-70 lg:group-hover:opacity-100" aria-hidden="true"></div>
+                  <div class="absolute inset-x-4 top-4 flex items-start justify-between gap-2">
+                    <span class="inline-flex items-center gap-1.5 rounded-full border border-ink-600/80 bg-ink-950/80 px-2.5 py-1 font-mono text-[10px] text-mist-200 backdrop-blur-md">
+                      <span class="h-1.5 w-1.5 rounded-full bg-sky-glow" aria-hidden="true"></span>Web App
+                    </span>
+                  </div>
+                  <div class="absolute inset-x-0 bottom-0 flex items-center gap-2 p-4 transition-all duration-300 lg:pointer-events-none lg:translate-y-2 lg:opacity-0 lg:group-focus-within:pointer-events-auto lg:group-focus-within:translate-y-0 lg:group-focus-within:opacity-100 lg:group-hover:pointer-events-auto lg:group-hover:translate-y-0 lg:group-hover:opacity-100">
+                    <a href="https://github.com/faridrahmatillah/TUBES_wcd" target="_blank" rel="noopener noreferrer" class="overlay-btn overlay-btn-ghost">
+                      kode
+                    </a>
+                    <span class="truncate font-mono text-[10px] text-mist-400">// team project · 3 orang</span>
+                  </div>
                 </div>
                 <div class="flex flex-1 flex-col p-5 sm:p-6">
-                  <div class="flex items-center justify-between gap-3 font-mono text-[11px] text-mist-500">
-                    <span class="truncate text-mint-400">~/projects/menumates</span>
-                  </div>
-                  <h4 class="mt-2.5 text-lg font-semibold tracking-tight text-mist-50">MenuMates</h4>
+                  <p class="truncate font-mono text-[11px] text-mint-400">~/projects/menumates</p>
+                  <h4 class="mt-2 text-xl font-bold tracking-tight text-mist-50">MenuMates</h4>
                   <p class="mt-2 flex-1 text-sm leading-relaxed text-mist-400">
                     Menu planner hasil tugas besar berkelompok: pilih menu makanan lalu lihat total kalori, harga, dan
                     kelengkapan kategori secara real-time.
@@ -759,36 +1080,37 @@
                     <li class="chip chip-sm">CSS</li>
                     <li class="chip chip-sm">JavaScript</li>
                   </ul>
-                  <div class="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-ink-800 pt-4 font-mono text-xs">
-                    <a href="https://github.com/faridrahmatillah/TUBES_wcd" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-mist-300 transition-colors hover:text-mint-300">
-                      <svg viewBox="0 0 24 24" class="h-3.5 w-3.5" aria-hidden="true"><path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2.16c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
-                      kode
-                    </a>
-                    <span class="font-mono text-[11px] text-mist-500">// team project · 3 orang</span>
-                  </div>
                 </div>
               </article>
 
               <!-- Game Corner -->
-              <article class="reveal lift group flex flex-col overflow-hidden rounded-2xl border border-ink-700 bg-ink-900/70" data-categories="web" style="--reveal-delay: 80ms">
-                <div class="relative overflow-hidden border-b border-ink-800">
+              <article class="reveal spotlight lift group relative flex flex-col overflow-hidden rounded-[1.5rem] border border-ink-700/90 bg-ink-900/60" data-categories="web" style="--reveal-delay: 80ms">
+                <div class="relative aspect-[16/10] overflow-hidden border-b border-ink-800 bg-ink-950">
                   <img
                     src="assets/projects/game-corner.svg"
                     alt="Pratinjau Game Corner, website rekomendasi game dengan kartu-kartu game"
-                    class="aspect-[16/10] w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]"
+                    class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.06]"
                     width="1200"
                     height="750"
                     loading="lazy"
+                    decoding="async"
                   />
-                  <span class="absolute left-4 top-4 inline-flex items-center gap-1.5 rounded-full border border-ink-600 bg-ink-950/80 px-2.5 py-1 font-mono text-[10.5px] text-mist-200 backdrop-blur">
-                    <span class="h-1.5 w-1.5 rounded-full bg-sky-glow" aria-hidden="true"></span>Web App
-                  </span>
+                  <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-ink-950 via-ink-950/35 to-transparent opacity-90 transition-opacity duration-300 lg:opacity-70 lg:group-hover:opacity-100" aria-hidden="true"></div>
+                  <div class="absolute inset-x-4 top-4 flex items-start justify-between gap-2">
+                    <span class="inline-flex items-center gap-1.5 rounded-full border border-ink-600/80 bg-ink-950/80 px-2.5 py-1 font-mono text-[10px] text-mist-200 backdrop-blur-md">
+                      <span class="h-1.5 w-1.5 rounded-full bg-sky-glow" aria-hidden="true"></span>Web App
+                    </span>
+                  </div>
+                  <div class="absolute inset-x-0 bottom-0 flex items-center gap-2 p-4 transition-all duration-300 lg:pointer-events-none lg:translate-y-2 lg:opacity-0 lg:group-focus-within:pointer-events-auto lg:group-focus-within:translate-y-0 lg:group-focus-within:opacity-100 lg:group-hover:pointer-events-auto lg:group-hover:translate-y-0 lg:group-hover:opacity-100">
+                    <a href="https://github.com/faridrahmatillah/UTS_WCD" target="_blank" rel="noopener noreferrer" class="overlay-btn overlay-btn-ghost">
+                      kode
+                    </a>
+                    <span class="truncate font-mono text-[10px] text-mist-400">// uts web client dev</span>
+                  </div>
                 </div>
                 <div class="flex flex-1 flex-col p-5 sm:p-6">
-                  <div class="flex items-center justify-between gap-3 font-mono text-[11px] text-mist-500">
-                    <span class="truncate text-mint-400">~/projects/game-corner</span>
-                  </div>
-                  <h4 class="mt-2.5 text-lg font-semibold tracking-tight text-mist-50">Game Corner</h4>
+                  <p class="truncate font-mono text-[11px] text-mint-400">~/projects/game-corner</p>
+                  <h4 class="mt-2 text-xl font-bold tracking-tight text-mist-50">Game Corner</h4>
                   <p class="mt-2 flex-1 text-sm leading-relaxed text-mist-400">
                     Website rekomendasi game multi-halaman dengan kartu per genre dan layout responsif — project UTS yang
                     dibangun pakai HTML, CSS, dan JavaScript murni.
@@ -798,36 +1120,37 @@
                     <li class="chip chip-sm">CSS</li>
                     <li class="chip chip-sm">JavaScript</li>
                   </ul>
-                  <div class="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-ink-800 pt-4 font-mono text-xs">
-                    <a href="https://github.com/faridrahmatillah/UTS_WCD" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-mist-300 transition-colors hover:text-mint-300">
-                      <svg viewBox="0 0 24 24" class="h-3.5 w-3.5" aria-hidden="true"><path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2.16c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
-                      kode
-                    </a>
-                    <span class="font-mono text-[11px] text-mist-500">// uts web client dev</span>
-                  </div>
                 </div>
               </article>
 
               <!-- individu_WAD -->
-              <article class="reveal lift group flex flex-col overflow-hidden rounded-2xl border border-ink-700 bg-ink-900/70" data-categories="web" style="--reveal-delay: 160ms">
-                <div class="relative overflow-hidden border-b border-ink-800">
+              <article class="reveal spotlight lift group relative flex flex-col overflow-hidden rounded-[1.5rem] border border-ink-700/90 bg-ink-900/60" data-categories="web" style="--reveal-delay: 160ms">
+                <div class="relative aspect-[16/10] overflow-hidden border-b border-ink-800 bg-ink-950">
                   <img
                     src="assets/projects/individu-wad.svg"
                     alt="Pratinjau landing page React individu WAD dengan katalog produk"
-                    class="aspect-[16/10] w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]"
+                    class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.06]"
                     width="1200"
                     height="750"
                     loading="lazy"
+                    decoding="async"
                   />
-                  <span class="absolute left-4 top-4 inline-flex items-center gap-1.5 rounded-full border border-ink-600 bg-ink-950/80 px-2.5 py-1 font-mono text-[10.5px] text-mist-200 backdrop-blur">
-                    <span class="h-1.5 w-1.5 rounded-full bg-sky-glow" aria-hidden="true"></span>Web App
-                  </span>
+                  <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-ink-950 via-ink-950/35 to-transparent opacity-90 transition-opacity duration-300 lg:opacity-70 lg:group-hover:opacity-100" aria-hidden="true"></div>
+                  <div class="absolute inset-x-4 top-4 flex items-start justify-between gap-2">
+                    <span class="inline-flex items-center gap-1.5 rounded-full border border-ink-600/80 bg-ink-950/80 px-2.5 py-1 font-mono text-[10px] text-mist-200 backdrop-blur-md">
+                      <span class="h-1.5 w-1.5 rounded-full bg-sky-glow" aria-hidden="true"></span>Web App
+                    </span>
+                  </div>
+                  <div class="absolute inset-x-0 bottom-0 flex items-center gap-2 p-4 transition-all duration-300 lg:pointer-events-none lg:translate-y-2 lg:opacity-0 lg:group-focus-within:pointer-events-auto lg:group-focus-within:translate-y-0 lg:group-focus-within:opacity-100 lg:group-hover:pointer-events-auto lg:group-hover:translate-y-0 lg:group-hover:opacity-100">
+                    <a href="https://github.com/faridrahmatillah/individu_WAD" target="_blank" rel="noopener noreferrer" class="overlay-btn overlay-btn-ghost">
+                      kode
+                    </a>
+                    <span class="truncate font-mono text-[10px] text-mist-400">// eksperimen react</span>
+                  </div>
                 </div>
                 <div class="flex flex-1 flex-col p-5 sm:p-6">
-                  <div class="flex items-center justify-between gap-3 font-mono text-[11px] text-mist-500">
-                    <span class="truncate text-mint-400">~/projects/individu-wad</span>
-                  </div>
-                  <h4 class="mt-2.5 text-lg font-semibold tracking-tight text-mist-50">FakeStore React App</h4>
+                  <p class="truncate font-mono text-[11px] text-mint-400">~/projects/individu-wad</p>
+                  <h4 class="mt-2 text-xl font-bold tracking-tight text-mist-50">FakeStore React App</h4>
                   <p class="mt-2 flex-1 text-sm leading-relaxed text-mist-400">
                     Eksperimen React pertama: SPA yang menampilkan katalog produk dari FakeStore API lewat Axios, lengkap
                     dengan React Router, komponen modular, dan state di localStorage.
@@ -839,13 +1162,6 @@
                     <li class="chip chip-sm">Axios</li>
                     <li class="chip chip-sm">React Router</li>
                   </ul>
-                  <div class="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-ink-800 pt-4 font-mono text-xs">
-                    <a href="https://github.com/faridrahmatillah/individu_WAD" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-mist-300 transition-colors hover:text-mint-300">
-                      <svg viewBox="0 0 24 24" class="h-3.5 w-3.5" aria-hidden="true"><path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2.16c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
-                      kode
-                    </a>
-                    <span class="font-mono text-[11px] text-mist-500">// eksperimen react</span>
-                  </div>
                 </div>
               </article>
             </div>
@@ -857,117 +1173,175 @@
         </div>
       </section>
 
+
       <!-- ============ JOURNEY ============ -->
-      <section id="journey" class="relative scroll-mt-24 border-y border-ink-800 bg-ink-900/40 py-20 md:py-28">
-        <div class="mx-auto w-full max-w-6xl px-6">
-          <div class="reveal">
-            <p class="font-mono text-sm text-mint-400"><span class="text-mist-500">~/</span>journey</p>
-            <h2 class="mt-3 text-3xl font-bold tracking-tight text-mist-50 md:text-4xl">Jejak belajarnya.</h2>
-            <p class="mt-4 max-w-2xl text-base leading-relaxed text-mist-400">
-              Dari tugas kelas sampai project yang dirancang sendiri — dicatat biar kelihatan progresnya.
-            </p>
+      <section id="journey" class="relative scroll-mt-24 overflow-hidden border-y border-ink-800 bg-ink-900/30 py-20 md:py-28">
+        <div class="pointer-events-none absolute -left-32 top-1/3 h-96 w-96 rounded-full bg-sky-glow/[0.05] blur-[110px]" aria-hidden="true"></div>
+        <div class="relative mx-auto w-full max-w-6xl px-6">
+          <div class="reveal flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+            <div>
+              <p class="section-tag">
+                <span class="text-mint-400">~/</span>journey
+                <span class="section-rule" aria-hidden="true"></span>
+                04
+              </p>
+              <h2 class="mt-3 text-3xl font-bold tracking-tight text-mist-50 sm:text-4xl">Jejak belajarnya.</h2>
+              <p class="mt-4 max-w-2xl text-base leading-relaxed text-mist-400">
+                Dari tugas kelas sampai project yang dirancang sendiri — dicatat biar kelihatan progresnya.
+              </p>
+            </div>
+            <p class="hidden font-mono text-[11px] text-mist-500 sm:block">// 4 tahap · masih berjalan</p>
           </div>
 
-          <ol class="relative mt-12 space-y-5 border-l border-ink-700 pl-6 sm:pl-8">
-            <li class="reveal relative">
-              <span class="absolute -left-[31px] top-6 h-3 w-3 rounded-full border-2 border-mint-400 bg-ink-950 sm:-left-[39px]" aria-hidden="true"></span>
-              <div class="lift rounded-2xl border border-ink-700 bg-ink-900/70 p-6">
-                <div class="flex flex-wrap items-center gap-3 font-mono text-xs">
-                  <span class="text-mint-400">Juli 2026</span>
-                  <span class="h-1 w-1 rounded-full bg-mist-500" aria-hidden="true"></span>
-                  <span class="text-mist-500">fondasi web · project kelas</span>
+          <div class="timeline-track mt-12">
+            <ol class="space-y-6">
+              <li class="reveal relative pl-12 sm:pl-16">
+                <span class="timeline-node" aria-hidden="true"><span class="h-2 w-2 rounded-full bg-current"></span></span>
+                <div class="spotlight lift rounded-[1.5rem] border border-ink-700/90 bg-ink-900/60 p-6 sm:p-7">
+                  <div class="flex flex-wrap items-center justify-between gap-3">
+                    <div class="flex flex-wrap items-center gap-2.5 font-mono text-[11px]">
+                      <span class="inline-flex items-center gap-1.5 rounded-full border border-mint-400/25 bg-mint-400/[0.08] px-2.5 py-1 text-mint-300">
+                        <span class="h-1.5 w-1.5 rounded-full bg-mint-400" aria-hidden="true"></span>Juli 2026
+                      </span>
+                      <span class="text-mist-500">fondasi web · project kelas</span>
+                    </div>
+                    <span class="font-mono text-[10.5px] tracking-[0.18em] text-mist-500">TAHAP 01</span>
+                  </div>
+                  <h3 class="mt-4 text-xl font-bold tracking-tight text-mist-50">Belajar membangun web dari nol</h3>
+                  <p class="mt-2 max-w-3xl text-sm leading-relaxed text-mist-300 sm:text-[15px]">
+                    Mulai dari HTML, CSS, dan JavaScript murni lewat <span class="text-mist-100">Game Corner</span> (UTS Web
+                    Client Development) sampai <span class="text-mist-100">MenuMates</span>, tugas besar berkelompok tiga orang
+                    dengan fitur hitung kalori dan harga menu.
+                  </p>
+                  <ul class="mt-5 flex flex-wrap gap-1.5" aria-label="Teknologi tahap ini">
+                    <li class="chip chip-sm">HTML</li>
+                    <li class="chip chip-sm">CSS</li>
+                    <li class="chip chip-sm">JavaScript</li>
+                  </ul>
                 </div>
-                <h3 class="mt-2.5 text-lg font-semibold tracking-tight text-mist-50">Belajar membangun web dari nol</h3>
-                <p class="mt-2 text-sm leading-relaxed text-mist-300">
-                  Mulai dari HTML, CSS, dan JavaScript murni lewat <span class="text-mist-100">Game Corner</span> (UTS Web
-                  Client Development) sampai <span class="text-mist-100">MenuMates</span>, tugas besar berkelompok tiga orang
-                  dengan fitur hitung kalori dan harga menu.
-                </p>
-              </div>
-            </li>
+              </li>
 
-            <li class="reveal relative" style="--reveal-delay: 80ms">
-              <span class="absolute -left-[31px] top-6 h-3 w-3 rounded-full border-2 border-mint-400 bg-ink-950 sm:-left-[39px]" aria-hidden="true"></span>
-              <div class="lift rounded-2xl border border-ink-700 bg-ink-900/70 p-6">
-                <div class="flex flex-wrap items-center gap-3 font-mono text-xs">
-                  <span class="text-mint-400">September 2026</span>
-                  <span class="h-1 w-1 rounded-full bg-mist-500" aria-hidden="true"></span>
-                  <span class="text-mist-500">react · spa</span>
+              <li class="reveal relative pl-12 sm:pl-16" style="--reveal-delay: 80ms">
+                <span class="timeline-node" aria-hidden="true"><span class="h-2 w-2 rounded-full bg-current"></span></span>
+                <div class="spotlight lift rounded-[1.5rem] border border-ink-700/90 bg-ink-900/60 p-6 sm:p-7">
+                  <div class="flex flex-wrap items-center justify-between gap-3">
+                    <div class="flex flex-wrap items-center gap-2.5 font-mono text-[11px]">
+                      <span class="inline-flex items-center gap-1.5 rounded-full border border-mint-400/25 bg-mint-400/[0.08] px-2.5 py-1 text-mint-300">
+                        <span class="h-1.5 w-1.5 rounded-full bg-mint-400" aria-hidden="true"></span>September 2026
+                      </span>
+                      <span class="text-mist-500">react · spa</span>
+                    </div>
+                    <span class="font-mono text-[10.5px] tracking-[0.18em] text-mist-500">TAHAP 02</span>
+                  </div>
+                  <h3 class="mt-4 text-xl font-bold tracking-tight text-mist-50">Masuk ke React</h3>
+                  <p class="mt-2 max-w-3xl text-sm leading-relaxed text-mist-300 sm:text-[15px]">
+                    <span class="text-mist-100">individu_WAD</span> jadi SPA React pertamaku: Vite, Tailwind, React Router,
+                    Axios untuk ambil data dari API, dan custom hook buat menyimpan state di localStorage.
+                  </p>
+                  <ul class="mt-5 flex flex-wrap gap-1.5" aria-label="Teknologi tahap ini">
+                    <li class="chip chip-sm">React</li>
+                    <li class="chip chip-sm">Vite</li>
+                    <li class="chip chip-sm">Tailwind CSS</li>
+                    <li class="chip chip-sm">React Router</li>
+                    <li class="chip chip-sm">Axios</li>
+                  </ul>
                 </div>
-                <h3 class="mt-2.5 text-lg font-semibold tracking-tight text-mist-50">Masuk ke React</h3>
-                <p class="mt-2 text-sm leading-relaxed text-mist-300">
-                  <span class="text-mist-100">individu_WAD</span> jadi SPA React pertamaku: Vite, Tailwind, React Router,
-                  Axios untuk ambil data dari API, dan custom hook buat menyimpan state di localStorage.
-                </p>
-              </div>
-            </li>
+              </li>
 
-            <li class="reveal relative" style="--reveal-delay: 160ms">
-              <span class="absolute -left-[31px] top-6 h-3 w-3 rounded-full border-2 border-mint-400 bg-ink-950 sm:-left-[39px]" aria-hidden="true"></span>
-              <div class="lift rounded-2xl border border-ink-700 bg-ink-900/70 p-6">
-                <div class="flex flex-wrap items-center gap-3 font-mono text-xs">
-                  <span class="text-mint-400">Oktober–November 2026</span>
-                  <span class="h-1 w-1 rounded-full bg-mist-500" aria-hidden="true"></span>
-                  <span class="text-mist-500">backend · ai</span>
+              <li class="reveal relative pl-12 sm:pl-16" style="--reveal-delay: 160ms">
+                <span class="timeline-node" aria-hidden="true"><span class="h-2 w-2 rounded-full bg-current"></span></span>
+                <div class="spotlight lift rounded-[1.5rem] border border-ink-700/90 bg-ink-900/60 p-6 sm:p-7">
+                  <div class="flex flex-wrap items-center justify-between gap-3">
+                    <div class="flex flex-wrap items-center gap-2.5 font-mono text-[11px]">
+                      <span class="inline-flex items-center gap-1.5 rounded-full border border-mint-400/25 bg-mint-400/[0.08] px-2.5 py-1 text-mint-300">
+                        <span class="h-1.5 w-1.5 rounded-full bg-mint-400" aria-hidden="true"></span>Oktober–November 2026
+                      </span>
+                      <span class="text-mist-500">backend · ai</span>
+                    </div>
+                    <span class="font-mono text-[10.5px] tracking-[0.18em] text-mist-500">TAHAP 03</span>
+                  </div>
+                  <h3 class="mt-4 text-xl font-bold tracking-tight text-mist-50">Naik ke backend dan integrasi AI</h3>
+                  <p class="mt-2 max-w-3xl text-sm leading-relaxed text-mist-300 sm:text-[15px]">
+                    <span class="text-mist-100">Smart-Chef-AI</span> membawaku ke Node.js, Express, dan Gemini API dengan input
+                    teks maupun gambar. <span class="text-mist-100">InventaHub</span> lanjut ke Laravel, MySQL, dan Docker
+                    dengan transaksi stok yang konsisten.
+                  </p>
+                  <ul class="mt-5 flex flex-wrap gap-1.5" aria-label="Teknologi tahap ini">
+                    <li class="chip chip-sm">Node.js</li>
+                    <li class="chip chip-sm">Express</li>
+                    <li class="chip chip-sm">Gemini API</li>
+                    <li class="chip chip-sm">Laravel</li>
+                    <li class="chip chip-sm">MySQL</li>
+                    <li class="chip chip-sm">Docker</li>
+                  </ul>
                 </div>
-                <h3 class="mt-2.5 text-lg font-semibold tracking-tight text-mist-50">Naik ke backend dan integrasi AI</h3>
-                <p class="mt-2 text-sm leading-relaxed text-mist-300">
-                  <span class="text-mist-100">Smart-Chef-AI</span> membawaku ke Node.js, Express, dan Gemini API dengan input
-                  teks maupun gambar. <span class="text-mist-100">InventaHub</span> lanjut ke Laravel, MySQL, dan Docker
-                  dengan transaksi stok yang konsisten.
-                </p>
-              </div>
-            </li>
+              </li>
 
-            <li class="reveal relative" style="--reveal-delay: 240ms">
-              <span class="absolute -left-[31px] top-6 h-3 w-3 rounded-full border-2 border-amber-glow bg-ink-950 sm:-left-[39px]" aria-hidden="true"></span>
-              <div class="lift rounded-2xl border border-amber-glow/25 bg-ink-900/70 p-6">
-                <div class="flex flex-wrap items-center gap-3 font-mono text-xs">
-                  <span class="text-amber-glow">sekarang</span>
-                  <span class="h-1 w-1 rounded-full bg-mist-500" aria-hidden="true"></span>
-                  <span class="text-mist-500">eksplorasi</span>
+              <li class="reveal relative pl-12 sm:pl-16" style="--reveal-delay: 240ms">
+                <span class="timeline-node is-current" aria-hidden="true"><span class="pulse-dot text-amber-glow"></span></span>
+                <div class="spotlight lift rounded-[1.5rem] border border-amber-glow/25 bg-gradient-to-br from-amber-glow/[0.055] via-ink-900/70 to-ink-900/60 p-6 sm:p-7">
+                  <div class="flex flex-wrap items-center justify-between gap-3">
+                    <div class="flex flex-wrap items-center gap-2.5 font-mono text-[11px]">
+                      <span class="inline-flex items-center gap-1.5 rounded-full border border-amber-glow/30 bg-amber-glow/10 px-2.5 py-1 text-amber-glow">
+                        <span class="h-1.5 w-1.5 rounded-full bg-amber-glow" aria-hidden="true"></span>Sekarang
+                      </span>
+                      <span class="text-mist-500">eksplorasi</span>
+                    </div>
+                    <span class="font-mono text-[10.5px] tracking-[0.18em] text-amber-glow/70">TAHAP 04 · LIVE</span>
+                  </div>
+                  <h3 class="mt-4 text-xl font-bold tracking-tight text-mist-50">Fase eksplorasi</h3>
+                  <p class="mt-2 max-w-3xl text-sm leading-relaxed text-mist-300 sm:text-[15px]">
+                    Membangun portofolio ini plus <span class="text-mist-100">GempaWatch</span> (data &amp; API),
+                    <span class="text-mist-100">TypeRush</span> (web game), dan <span class="text-mist-100">gitreport</span> (CLI
+                    tools) untuk memperluas sudut pandang di luar web app.
+                  </p>
+                  <ul class="mt-5 flex flex-wrap gap-1.5" aria-label="Teknologi tahap ini">
+                    <li class="chip chip-sm">Data visualization</li>
+                    <li class="chip chip-sm">API publik</li>
+                    <li class="chip chip-sm">CLI tools</li>
+                    <li class="chip chip-sm">Integrasi AI</li>
+                  </ul>
                 </div>
-                <h3 class="mt-2.5 text-lg font-semibold tracking-tight text-mist-50">Fase eksplorasi</h3>
-                <p class="mt-2 text-sm leading-relaxed text-mist-300">
-                  Membangun portofolio ini plus <span class="text-mist-100">GempaWatch</span> (data &amp; API),
-                  <span class="text-mist-100">TypeRush</span> (web game), dan <span class="text-mist-100">gitreport</span> (CLI
-                  tools) untuk memperluas sudut pandang di luar web app.
-                </p>
-              </div>
-            </li>
-          </ol>
+              </li>
+            </ol>
+          </div>
         </div>
       </section>
 
       <!-- ============ CONTACT ============ -->
       <section id="contact" class="relative scroll-mt-24 overflow-hidden py-20 md:py-28">
-        <div class="pointer-events-none absolute left-1/2 top-1/2 h-96 w-[42rem] -translate-x-1/2 -translate-y-1/2 rounded-full bg-mint-500/10 blur-[120px]" aria-hidden="true"></div>
+        <div class="pointer-events-none absolute left-1/2 top-1/2 h-[26rem] w-[42rem] -translate-x-1/2 -translate-y-1/2 rounded-full bg-mint-500/10 blur-[120px]" aria-hidden="true"></div>
 
         <div class="relative mx-auto w-full max-w-6xl px-6">
-          <div class="reveal mx-auto max-w-3xl overflow-hidden rounded-2xl border border-ink-700 bg-ink-900/80 shadow-2xl shadow-black/30">
-            <div class="flex items-center gap-2 border-b border-ink-700 bg-ink-850 px-4 py-3">
+          <div class="reveal relative overflow-hidden rounded-[2rem] border border-mint-400/20 bg-ink-900/75 shadow-2xl shadow-black/40">
+            <div class="bg-grid-soft pointer-events-none absolute inset-0 opacity-60" style="mask-image: radial-gradient(ellipse 85% 95% at 50% 100%, #000, transparent)" aria-hidden="true"></div>
+            <div class="pointer-events-none absolute -bottom-36 left-1/2 h-80 w-[44rem] -translate-x-1/2 rounded-full bg-mint-500/15 blur-[110px]" aria-hidden="true"></div>
+            <span class="pointer-events-none absolute -right-4 -top-12 select-none font-mono text-[12rem] font-bold leading-none text-mint-400/[0.045] sm:text-[18rem]" aria-hidden="true">&gt;_</span>
+
+            <div class="relative flex items-center gap-2 border-b border-ink-800/90 bg-ink-950/50 px-5 py-3.5">
               <span class="h-2.5 w-2.5 rounded-full bg-[#ff5f57]" aria-hidden="true"></span>
               <span class="h-2.5 w-2.5 rounded-full bg-[#febc2e]" aria-hidden="true"></span>
               <span class="h-2.5 w-2.5 rounded-full bg-[#28c840]" aria-hidden="true"></span>
-              <span class="ml-3 font-mono text-[11px] text-mist-500">say-hi.sh</span>
+              <span class="ml-2 flex-1 truncate text-center font-mono text-[11px] text-mist-500">farid@porto: ~/contact</span>
+              <span class="hidden items-center gap-1.5 font-mono text-[10px] text-mint-400/90 sm:inline-flex">
+                <span class="h-1.5 w-1.5 rounded-full bg-mint-400" aria-hidden="true"></span>online
+              </span>
             </div>
 
-            <div class="px-6 py-10 text-center sm:px-10 sm:py-12">
+            <div class="relative px-6 py-14 text-center sm:px-10 sm:py-16 lg:py-20">
               <p class="font-mono text-sm text-mint-400"><span class="text-mist-500">$</span> ./say-hi.sh</p>
-              <h2 class="mx-auto mt-4 max-w-xl text-3xl font-bold leading-tight tracking-tight text-mist-50 md:text-4xl">
-                Punya ide project atau mau ngobrol soal tech?
+              <h2 class="mx-auto mt-5 max-w-3xl text-balance text-[2.15rem] font-extrabold leading-[1.05] tracking-[-0.035em] text-mist-50 sm:text-5xl lg:text-6xl">
+                Punya ide atau peluang?<br class="hidden sm:block" />
+                Ajak aku <span class="text-gradient-mint">ngobrol.</span>
               </h2>
-              <p class="mx-auto mt-4 max-w-xl text-base leading-relaxed text-mist-400">
+              <p class="mx-auto mt-5 max-w-xl text-base leading-relaxed text-mist-400 sm:text-[17px]">
                 Aku selalu terbuka buat diskusi, kolaborasi, atau sekadar bertukar pikiran. Paling gampang lewat email atau
                 GitHub.
               </p>
 
-              <div class="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
-                <a
-                  href="mailto:faridrahmatillah972@gmail.com"
-                  class="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-mint-400 px-5 py-3 font-mono text-sm font-semibold text-ink-950 transition-all duration-300 hover:bg-mint-300 hover:shadow-[0_0_34px_-8px_rgba(52,211,153,0.75)] sm:w-auto"
-                >
-                  <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <div class="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
+                <a href="mailto:faridrahmatillah972@gmail.com" class="btn btn-primary btn-lg w-full sm:w-auto">
+                  <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <rect x="3" y="5" width="18" height="14" rx="2" />
                     <path d="m3 7 9 6 9-6" />
                   </svg>
@@ -977,7 +1351,7 @@
                   href="https://github.com/faridrahmatillah"
                   target="_blank"
                   rel="noopener noreferrer"
-                  class="inline-flex w-full items-center justify-center gap-2 rounded-xl border border-ink-600 bg-ink-850/70 px-5 py-3 font-mono text-sm font-medium text-mist-100 transition-colors hover:border-mint-400/50 hover:text-mint-200 sm:w-auto"
+                  class="btn btn-ghost btn-lg w-full sm:w-auto"
                 >
                   <svg viewBox="0 0 24 24" class="h-4 w-4" aria-hidden="true">
                     <path
@@ -989,23 +1363,27 @@
                 </a>
               </div>
 
-              <div class="mt-7 flex flex-col items-center justify-center gap-2 font-mono text-xs text-mist-500 sm:flex-row sm:gap-3">
-                <span>atau salin email:</span>
-                <button
-                  id="copy-email"
-                  type="button"
-                  data-email="faridrahmatillah972@gmail.com"
-                  class="inline-flex max-w-full items-center gap-2 rounded-lg border border-ink-600 bg-ink-850 px-3 py-1.5 text-mist-200 transition-colors hover:border-mint-400/40 hover:text-mint-200"
-                >
-                  <code class="truncate">faridrahmatillah972@gmail.com</code>
-                  <span class="flex shrink-0 items-center gap-1 text-mint-300" aria-live="polite">
-                    <svg viewBox="0 0 24 24" class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                      <rect x="9" y="9" width="11" height="11" rx="2" />
-                      <path d="M5 15V5a2 2 0 0 1 2-2h10" />
-                    </svg>
-                    <span id="copy-email-status">salin</span>
-                  </span>
-                </button>
+              <div class="mt-8 flex flex-col items-center justify-center gap-2.5">
+                <div class="flex max-w-full flex-col items-center gap-2.5 sm:flex-row">
+                  <span class="font-mono text-[11px] text-mist-500">atau salin email</span>
+                  <button
+                    id="copy-email"
+                    type="button"
+                    data-email="faridrahmatillah972@gmail.com"
+                    class="copy-btn"
+                    aria-label="Salin email faridrahmatillah972@gmail.com ke clipboard"
+                  >
+                    <code class="truncate">faridrahmatillah972@gmail.com</code>
+                    <span class="copy-status" aria-live="polite">
+                      <svg viewBox="0 0 24 24" class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect x="9" y="9" width="11" height="11" rx="2" />
+                        <path d="M5 15V5a2 2 0 0 1 2-2h10" />
+                      </svg>
+                      <span id="copy-email-status">salin</span>
+                    </span>
+                  </button>
+                </div>
+                <p class="font-mono text-[10.5px] text-mist-500">// terbuka untuk magang · kolaborasi · proyek web</p>
               </div>
             </div>
           </div>
@@ -1014,21 +1392,77 @@
     </main>
 
     <!-- ============ FOOTER ============ -->
-    <footer class="border-t border-ink-800 bg-ink-950">
-      <div class="mx-auto flex w-full max-w-6xl flex-col gap-6 px-6 py-10 md:flex-row md:items-center md:justify-between">
-        <div>
-          <a href="#home" class="inline-flex items-center gap-2.5 font-mono text-sm font-semibold text-mist-100">
-            <span class="grid h-7 w-7 place-items-center rounded-md border border-mint-400/30 bg-mint-400/10 text-[11px] font-bold text-mint-300" aria-hidden="true">&gt;_</span>
-            ~/<span class="text-mint-400">farid</span>
-          </a>
-          <p class="mt-3 max-w-sm text-sm leading-relaxed text-mist-500">
-            Dibangun dengan HTML, Tailwind CSS, dan JavaScript murni. Kodenya juga terbuka di GitHub.
-          </p>
+    <footer class="relative border-t border-ink-800 bg-ink-950">
+      <div class="mx-auto w-full max-w-6xl px-6 py-12">
+        <div class="grid gap-10 md:grid-cols-[1.25fr_0.7fr_0.95fr]">
+          <div>
+            <a href="#home" class="inline-flex items-center gap-2.5 font-mono text-sm font-semibold text-mist-100">
+              <span class="grid h-7 w-7 place-items-center rounded-md border border-mint-400/30 bg-mint-400/10 text-[11px] font-bold text-mint-300" aria-hidden="true">&gt;_</span>
+              ~/<span class="text-mint-400">farid</span>
+            </a>
+            <p class="mt-3 max-w-sm text-sm leading-relaxed text-mist-500">
+              Dibangun dengan HTML, Tailwind CSS, dan JavaScript murni. Kodenya juga terbuka di GitHub.
+            </p>
+            <p class="mt-4 font-mono text-[10.5px] text-mist-500">// dibangun sambil terus belajar</p>
+          </div>
+
+          <nav aria-label="Navigasi footer">
+            <p class="font-mono text-[10.5px] uppercase tracking-[0.18em] text-mist-500">Jelajahi</p>
+            <ul class="mt-4 space-y-2.5 text-sm">
+              <li><a href="#about" class="text-mist-300 transition-colors hover:text-mint-300">Tentang</a></li>
+              <li><a href="#skills" class="text-mist-300 transition-colors hover:text-mint-300">Skills</a></li>
+              <li><a href="#projects" class="text-mist-300 transition-colors hover:text-mint-300">Projects</a></li>
+              <li><a href="#journey" class="text-mist-300 transition-colors hover:text-mint-300">Journey</a></li>
+              <li><a href="#contact" class="text-mist-300 transition-colors hover:text-mint-300">Kontak</a></li>
+            </ul>
+          </nav>
+
+          <div>
+            <p class="font-mono text-[10.5px] uppercase tracking-[0.18em] text-mist-500">Terhubung</p>
+            <ul class="mt-4 space-y-3 text-sm">
+              <li>
+                <a
+                  href="https://github.com/faridrahmatillah"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-2.5 font-mono text-xs text-mist-300 transition-colors hover:text-mint-300"
+                >
+                  <svg viewBox="0 0 24 24" class="h-4 w-4" aria-hidden="true">
+                    <path
+                      fill="currentColor"
+                      d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2.16c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"
+                    />
+                  </svg>
+                  github.com/faridrahmatillah
+                </a>
+              </li>
+              <li>
+                <a
+                  href="mailto:faridrahmatillah972@gmail.com"
+                  class="inline-flex items-center gap-2.5 font-mono text-xs text-mist-300 transition-colors hover:text-mint-300"
+                >
+                  <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="5" width="18" height="14" rx="2" />
+                    <path d="m3 7 9 6 9-6" />
+                  </svg>
+                  faridrahmatillah972@gmail.com
+                </a>
+              </li>
+              <li>
+                <a href="#contact" class="inline-flex items-center gap-2.5 font-mono text-xs text-mist-300 transition-colors hover:text-mint-300">
+                  <span class="grid h-4 w-4 place-items-center text-mint-400" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m0 0-5-5m5 5-5 5" /></svg>
+                  </span>
+                  Ajak kerja sama
+                </a>
+              </li>
+            </ul>
+          </div>
         </div>
-        <div class="flex flex-col gap-2 font-mono text-xs text-mist-500 md:items-end">
-          <a href="https://github.com/faridrahmatillah" target="_blank" rel="noopener noreferrer" class="text-mist-400 transition-colors hover:text-mint-300">github.com/faridrahmatillah</a>
-          <p>© <span id="year">2026</span> Farid Rahmatillah</p>
-          <p class="text-mist-500">// dibangun sambil terus belajar</p>
+
+        <div class="mt-10 flex flex-col gap-2.5 border-t border-ink-800 pt-6 font-mono text-[10.5px] text-mist-500 sm:flex-row sm:items-center sm:justify-between">
+          <p>© <span id="year">2026</span> Farid Rahmatillah. Semua hak dilindungi.</p>
+          <p class="text-mist-500">HTML · Tailwind CSS · JavaScript murni</p>
         </div>
       </div>
     </footer>
