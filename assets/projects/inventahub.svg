@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-labelledby="t d">
+  <title id="t">InventaHub — dashboard inventaris gudang</title>
+  <desc id="d">Pratinjau dashboard InventaHub: sidebar navigasi, tiga kartu statistik, dan tabel produk dengan status stok.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1613"/>
+      <stop offset="1" stop-color="#050908"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#34d399" stroke-opacity=".07"/>
+    </pattern>
+    <radialGradient id="glow" cx="85%" cy="5%" r="75%">
+      <stop offset="0" stop-color="#34d399" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#34d399" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="26" flood-color="#000" flood-opacity=".55"/>
+    </filter>
+    <clipPath id="win">
+      <rect x="70" y="80" width="1060" height="590" rx="24"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <rect width="1200" height="750" fill="url(#grid)"/>
+  <rect width="1200" height="750" fill="url(#glow)"/>
+
+  <g filter="url(#shadow)">
+    <rect x="70" y="80" width="1060" height="590" rx="24" fill="#0b1512" stroke="#203a31"/>
+  </g>
+
+  <g clip-path="url(#win)">
+    <!-- title bar -->
+    <rect x="70" y="80" width="1060" height="54" fill="#0d1815"/>
+    <line x1="70" y1="134" x2="1130" y2="134" stroke="#1c3029"/>
+    <circle cx="98" cy="107" r="6" fill="#ff5f57"/>
+    <circle cx="120" cy="107" r="6" fill="#febc2e"/>
+    <circle cx="142" cy="107" r="6" fill="#28c840"/>
+    <text x="600" y="113" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="17" fill="#6f8a7d">inventahub — dashboard</text>
+
+    <!-- sidebar -->
+    <rect x="70" y="135" width="220" height="535" fill="#09120f"/>
+    <line x1="290" y1="135" x2="290" y2="670" stroke="#172a23"/>
+
+    <rect x="92" y="158" width="42" height="42" rx="12" fill="#34d399" fill-opacity=".14" stroke="#34d399" stroke-opacity=".4"/>
+    <text x="113" y="186" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="17" font-weight="700" fill="#6ee7b7">IH</text>
+    <text x="146" y="177" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" fill="#eef7f1">InventaHub</text>
+    <text x="146" y="197" font-family="'JetBrains Mono', Consolas, monospace" font-size="12" fill="#6f8a7d">GudangKita</text>
+
+    <!-- nav -->
+    <rect x="86" y="258" width="188" height="40" rx="10" fill="#34d399" fill-opacity=".13"/>
+    <rect x="86" y="267" width="3" height="22" rx="1.5" fill="#34d399"/>
+
+    <g font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15">
+      <rect x="106" y="271" width="14" height="14" rx="4" fill="#34d399"/>
+      <text x="134" y="286" fill="#a7f3d0" font-weight="600">Dashboard</text>
+
+      <rect x="106" y="319" width="14" height="14" rx="4" fill="#3b584d"/>
+      <text x="134" y="334" fill="#8fa79b">Produk</text>
+
+      <rect x="106" y="367" width="14" height="14" rx="4" fill="#3b584d"/>
+      <text x="134" y="382" fill="#8fa79b">Kategori</text>
+
+      <rect x="106" y="415" width="14" height="14" rx="4" fill="#3b584d"/>
+      <text x="134" y="430" fill="#8fa79b">Pemasok</text>
+
+      <rect x="106" y="463" width="14" height="14" rx="4" fill="#3b584d"/>
+      <text x="134" y="478" fill="#8fa79b">Transaksi</text>
+
+      <rect x="106" y="511" width="14" height="14" rx="4" fill="#3b584d"/>
+      <text x="134" y="526" fill="#8fa79b">Stok Opname</text>
+    </g>
+
+    <!-- user -->
+    <rect x="86" y="600" width="188" height="50" rx="10" fill="#0f1c17" stroke="#1b3028"/>
+    <circle cx="111" cy="625" r="13" fill="#34d399" fill-opacity=".25"/>
+    <text x="111" y="630" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#a7f3d0">A</text>
+    <text x="132" y="621" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#dcebe3">Admin Gudang</text>
+    <text x="132" y="639" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" fill="#6f8a7d">admin@demo</text>
+
+    <!-- heading row -->
+    <text x="322" y="186" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="27" font-weight="700" fill="#f3f9f5">Dashboard</text>
+    <text x="322" y="209" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#7c968a">Ringkasan stok gudang hari ini</text>
+
+    <rect x="846" y="164" width="180" height="34" rx="17" fill="#0f1c17" stroke="#1d332b"/>
+    <circle cx="866" cy="181" r="5.5" fill="none" stroke="#6f8a7d" stroke-width="1.8"/>
+    <line x1="870" y1="185" x2="874" y2="189" stroke="#6f8a7d" stroke-width="1.8" stroke-linecap="round"/>
+    <text x="882" y="186" font-family="'JetBrains Mono', Consolas, monospace" font-size="12" fill="#637e71">Cari produk...</text>
+
+    <circle cx="1070" cy="181" r="17" fill="#0f1c17" stroke="#1d332b"/>
+    <path d="M1069 174a4 4 0 0 1 4 4v4l1.5 2h-11l1.5-2v-4a4 4 0 0 1 4-4z" fill="none" stroke="#8fa79b" stroke-width="1.6" stroke-linejoin="round"/>
+    <circle cx="1080" cy="169" r="3.5" fill="#34d399" stroke="#0b1512" stroke-width="2"/>
+
+    <!-- stat cards -->
+    <g>
+      <rect x="322" y="232" width="246" height="108" rx="16" fill="#0f1b17" stroke="#1d332b"/>
+      <text x="342" y="260" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#7f978a">Total Produk</text>
+      <text x="342" y="298" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="31" font-weight="700" fill="#f3f9f5">128</text>
+      <text x="342" y="322" font-family="'JetBrains Mono', Consolas, monospace" font-size="11" fill="#34d399">+12 minggu ini</text>
+      <rect x="518" y="252" width="34" height="34" rx="10" fill="#34d399" fill-opacity=".14"/>
+      <rect x="527" y="274" width="4" height="6" rx="2" fill="#34d399"/>
+      <rect x="533" y="269" width="4" height="11" rx="2" fill="#34d399"/>
+      <rect x="539" y="264" width="4" height="16" rx="2" fill="#34d399"/>
+    </g>
+
+    <g>
+      <rect x="584" y="232" width="246" height="108" rx="16" fill="#0f1b17" stroke="#1d332b"/>
+      <text x="604" y="260" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#7f978a">Stok Menipis</text>
+      <text x="604" y="298" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="31" font-weight="700" fill="#f3f9f5">6</text>
+      <text x="604" y="322" font-family="'JetBrains Mono', Consolas, monospace" font-size="11" fill="#fbbf24">perlu restock</text>
+      <rect x="780" y="252" width="34" height="34" rx="10" fill="#fbbf24" fill-opacity=".14"/>
+      <rect x="795" y="260" width="4" height="11" rx="2" fill="#fbbf24"/>
+      <rect x="795" y="275" width="4" height="4" rx="2" fill="#fbbf24"/>
+    </g>
+
+    <g>
+      <rect x="846" y="232" width="246" height="108" rx="16" fill="#0f1b17" stroke="#1d332b"/>
+      <text x="866" y="260" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#7f978a">Transaksi Hari Ini</text>
+      <text x="866" y="298" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="31" font-weight="700" fill="#f3f9f5">24</text>
+      <text x="866" y="322" font-family="'JetBrains Mono', Consolas, monospace" font-size="11" fill="#38bdf8">+5 dari kemarin</text>
+      <rect x="1042" y="252" width="34" height="34" rx="10" fill="#38bdf8" fill-opacity=".14"/>
+      <circle cx="1059" cy="269" r="9" fill="none" stroke="#38bdf8" stroke-width="2"/>
+      <path d="M1059 264v5l3.5 2" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- table card -->
+    <rect x="322" y="362" width="770" height="288" rx="16" fill="#0f1b17" stroke="#1d332b"/>
+    <text x="344" y="394" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="16.5" font-weight="600" fill="#eef7f1">Produk Terbaru</text>
+    <text x="1070" y="394" text-anchor="end" font-family="'JetBrains Mono', Consolas, monospace" font-size="12" fill="#34d399">Lihat semua →</text>
+
+    <rect x="338" y="412" width="738" height="30" rx="8" fill="#0b1512"/>
+    <g font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" fill="#6f8a7d">
+      <text x="356" y="432">PRODUK</text>
+      <text x="696" y="432">STOK</text>
+      <text x="806" y="432">STATUS</text>
+      <text x="938" y="432">HARGA</text>
+    </g>
+
+    <!-- row 1 -->
+    <rect x="354" y="454" width="32" height="32" rx="9" fill="#34d399" fill-opacity=".14"/>
+    <text x="370" y="475" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="13" font-weight="700" fill="#6ee7b7">M</text>
+    <text x="398" y="469" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#e9f2ec">Minyak Goreng 1L</text>
+    <text x="398" y="485" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" fill="#657d71">SKU-0012</text>
+    <text x="696" y="474" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" fill="#cbdcd2">24 pcs</text>
+    <rect x="800" y="461" width="82" height="24" rx="12" fill="#34d399" fill-opacity=".14"/>
+    <text x="841" y="477" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600" fill="#6ee7b7">Aman</text>
+    <text x="938" y="474" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" fill="#cbdcd2">Rp 18.500</text>
+    <line x1="338" y1="494" x2="1076" y2="494" stroke="#172a23"/>
+
+    <!-- row 2 -->
+    <rect x="354" y="506" width="32" height="32" rx="9" fill="#fbbf24" fill-opacity=".14"/>
+    <text x="370" y="527" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="13" font-weight="700" fill="#fbbf24">G</text>
+    <text x="398" y="521" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#e9f2ec">Gula Pasir 1kg</text>
+    <text x="398" y="537" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" fill="#657d71">SKU-0007</text>
+    <text x="696" y="526" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" fill="#cbdcd2">4 pcs</text>
+    <rect x="800" y="513" width="82" height="24" rx="12" fill="#fbbf24" fill-opacity=".14"/>
+    <text x="841" y="529" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600" fill="#fbbf24">Menipis</text>
+    <text x="938" y="526" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" fill="#cbdcd2">Rp 16.000</text>
+    <line x1="338" y1="546" x2="1076" y2="546" stroke="#172a23"/>
+
+    <!-- row 3 -->
+    <rect x="354" y="558" width="32" height="32" rx="9" fill="#34d399" fill-opacity=".14"/>
+    <text x="370" y="579" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="13" font-weight="700" fill="#6ee7b7">K</text>
+    <text x="398" y="573" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#e9f2ec">Kopi Bubuk 200g</text>
+    <text x="398" y="589" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" fill="#657d71">SKU-0021</text>
+    <text x="696" y="578" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" fill="#cbdcd2">42 pcs</text>
+    <rect x="800" y="565" width="82" height="24" rx="12" fill="#34d399" fill-opacity=".14"/>
+    <text x="841" y="581" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600" fill="#6ee7b7">Aman</text>
+    <text x="938" y="578" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" fill="#cbdcd2">Rp 24.000</text>
+    <line x1="338" y1="598" x2="1076" y2="598" stroke="#172a23"/>
+
+    <!-- row 4 -->
+    <rect x="354" y="610" width="32" height="32" rx="9" fill="#fbbf24" fill-opacity=".14"/>
+    <text x="370" y="631" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="13" font-weight="700" fill="#fbbf24">T</text>
+    <text x="398" y="625" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#e9f2ec">Tepung Terigu 1kg</text>
+    <text x="398" y="641" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" fill="#657d71">SKU-0003</text>
+    <text x="696" y="630" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" fill="#cbdcd2">2 pcs</text>
+    <rect x="800" y="617" width="82" height="24" rx="12" fill="#fbbf24" fill-opacity=".14"/>
+    <text x="841" y="633" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600" fill="#fbbf24">Menipis</text>
+    <text x="938" y="630" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" fill="#cbdcd2">Rp 12.500</text>
+  </g>
+</svg>
